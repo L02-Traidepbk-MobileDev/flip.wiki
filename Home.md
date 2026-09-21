@@ -9,7 +9,7 @@ kết nối với nhau thông qua các khoảnh khắc check-in ẩn danh.
 
 - **Course:** CO3043 - Mobile Application Development
 - **Class:** L02
-- **Group:** traidepbk
+- **Group:** Traidepbk
 - **Project:** Flip
 
 ## Documentation

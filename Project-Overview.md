@@ -6,8 +6,8 @@ Flip
 **2. Project Slogan**
 *No check-in ➔ No discovery.*
 
-**3. Purpose (Mục đích cốt lõi)**
-Mục đích của Flip là dỡ bỏ rào cản tâm lý e ngại khi tiến tới làm quen với người lạ ở ngoài đời thực. Bằng cách tận dụng bối cảnh "cùng lúc, cùng nơi", ứng dụng cung cấp một lớp tương tác kỹ thuật số tự nhiên, ẩn danh và an toàn, giúp những người trẻ hướng nội dễ dàng kết nối với nhau mà không phải chịu áp lực về ngoại hình hay nỗi lo bị phơi bày thông tin cá nhân.
+**3. Purpose **
+* Mục đích của Flip là dỡ bỏ rào cản tâm lý e ngại khi tiến tới làm quen với người lạ ở ngoài đời thực. Bằng cách tận dụng bối cảnh "cùng lúc, cùng nơi", ứng dụng cung cấp một lớp tương tác kỹ thuật số tự nhiên, ẩn danh và an toàn, giúp những người trẻ hướng nội dễ dàng kết nối với nhau mà không phải chịu áp lực về ngoại hình hay nỗi lo bị phơi bày thông tin cá nhân.
 
 **4. Project Goals**
 * **Hoàn thiện Prototype MVP:** Xây dựng thành công nguyên mẫu ứng dụng trong học kỳ nhằm chứng minh luồng trải nghiệm cốt lõi: *Xác thực vị trí thực tế ➔ Check-in bằng ảnh ẩn danh ➔ Ghép đôi (Mutual Match) ➔ Nhắn tin 1-1*.

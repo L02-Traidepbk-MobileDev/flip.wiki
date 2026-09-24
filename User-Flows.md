@@ -1,2 +1,1 @@
-![alt](url)
-<img width="1786" height="2679" alt="mobile drawio" src="https://github.com/user-attachments/assets/8d3400e9-d97a-4309-b10b-a035d5865eba" />
+<img width="1804" height="2332" alt="mobile drawio" src="https://github.com/user-attachments/assets/c29241f8-1e14-45c4-9d9a-f06654ba077e" />

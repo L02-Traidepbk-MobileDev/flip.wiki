@@ -25,7 +25,7 @@ Phân tích kỹ thuật về kiến trúc của các sản phẩm hiện tại 
 | Architecture / Mechanism | Tinder / Bumble | Happn | Litmatch | Locket | **FLIP (Target System)** |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Location Query** | Bán kính rộng (Km) | Background tracking | Không áp dụng | Không áp dụng | **Hyper-local Geofence** |
-| **Data Privacy Vector** | Trung bình | Thấp (Lưu log lịch sử) | Cao | Cao | **Rất cao (No background log)** |
+| **Data Privacy** | Trung bình | Thấp (Lưu log lịch sử) | Cao | Cao | **Rất cao (No background log)** |
 | **Data Entity Focus** | Identity-first | Identity-first | Virtual Avatar | Content-first | **Content-first (Vibe/Image)** |
 | **Discovery Graph** | Open (Khoảng cách) | Open (Giao cắt) | Open (Random) | Closed | **Contextual Open (Cùng không gian)** |
 | **Location Validation**| ❌ Bỏ qua | ❌ Dựa trên GPS logs | ❌ Bỏ qua | ❌ Bỏ qua | ✅ **Strict Check-in** |

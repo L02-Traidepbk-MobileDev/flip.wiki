@@ -40,8 +40,6 @@ Tinder cho thấy nhu cầu khám phá và kết nối với người lạ là r
 
 Đây là cơ hội để Flip tập trung vào mô hình same place + same time thay vì chỉ dựa trên bán kính địa lý.
 
----
-
 ### 1.2 Bumble
 
 #### Overview
@@ -73,8 +71,6 @@ Bumble là ứng dụng dating và social discovery có mô hình tương tự T
 Bumble cho thấy việc kiểm soát thời điểm và điều kiện bắt đầu tương tác có thể giúp tạo cảm giác an toàn hơn cho người dùng.
 
 Flip có thể kế thừa nguyên tắc mutual consent, nhưng thay đổi điểm bắt đầu từ profile cá nhân sang anonymous moment tại cùng địa điểm.
-
----
 
 ### 1.3 Happn
 
@@ -108,8 +104,6 @@ Happn chứng minh rằng location context có thể tạo ra một trải nghi�
 
 Tuy nhiên, Flip có thể tiếp cận theo hướng khác: thay vì theo dõi lịch sử đi ngang qua, Flip chỉ cần xác nhận người dùng đang hoặc vừa có mặt tại một location cụ thể thông qua check-in.
 
----
-
 ### 1.4 Litmatch
 
 #### Overview
@@ -141,8 +135,6 @@ Litmatch là một nền tảng social discovery tập trung vào việc kết n
 Litmatch cho thấy anonymity có thể giảm áp lực khi bắt đầu trò chuyện với người lạ. Tuy nhiên, anonymity nếu không đi kèm với một bối cảnh thực tế có thể khiến mối quan hệ chỉ tồn tại trong môi trường online.
 
 Flip kết hợp anonymous discovery với location context, giúp người dùng vừa giữ được sự riêng tư ban đầu, vừa biết rằng người kia có liên quan đến cùng một địa điểm thực tế.
-
----
 
 ### 1.5 Locket Widget
 
@@ -213,8 +205,6 @@ Thay vì “Ai đang ở gần tôi?”, Flip tập trung vào **“Ai đang ho�
 
 Điều này giúp giảm khoảng cách giữa online discovery và khả năng bắt đầu một tương tác ngoài đời thực.
 
----
-
 ### Gap 2 – Profile-centric discovery tạo áp lực khi bắt đầu kết nối
 
 Các dating app truyền thống thường sử dụng Ảnh cá nhân → Profile → Swipe làm cơ chế discovery chính.
@@ -226,8 +216,6 @@ Các dating app truyền thống thường sử dụng Ảnh cá nhân → Profi
 Flip sử dụng mô hình Moment → Anonymous Discovery → Like → Match. Người dùng khám phá một **khoảnh khắc hoặc “vibe”** trước khi biết rõ danh tính của người đăng.
 
 Cách tiếp cận này giúp giảm sự phụ thuộc vào hồ sơ cá nhân và cho phép người dùng bắt đầu tương tác với ít áp lực hơn.
-
----
 
 ### Gap 3 – Anonymous social apps thiếu bối cảnh thực tế
 

@@ -1,15 +1,6 @@
 # MVP Features
 
-> MVP của **Flip – Anonymous Location-based Social Matching** tập trung vào một mục tiêu cốt lõi:
->
-> **Giúp những người đang ở cùng một địa điểm có thể khám phá và kết nối với nhau một cách tự nhiên, ít áp lực và vẫn bảo vệ quyền riêng tư.**
->
-> Thay vì hiển thị hồ sơ cá nhân ngay từ đầu như các ứng dụng dating truyền thống, Flip cho phép người dùng **check-in tại một địa điểm, đăng khoảnh khắc ẩn danh và khám phá những người đang hoặc vừa có mặt tại cùng nơi**.
->
-> MVP hướng tới việc kiểm chứng core flow:
->
-> **Location Verification → Check-in → Anonymous Discovery → Mutual Matching → Chat**
-
+> MVP của Flip tập trung vào một mục tiêu cốt lõi: Giúp những người đang ở cùng một địa điểm có thể khám phá và kết nối với nhau một cách tự nhiên, ít áp lực và vẫn bảo vệ quyền riêng tư.
 ---
 
 ## 1. Vấn đề cốt lõi cần giải quyết

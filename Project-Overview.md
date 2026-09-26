@@ -4,7 +4,8 @@
 
 **Flip – Anonymous Location-based Social Matching**
 
-## 2. Project Slogan**
+## 2. Project Slogan
+
 *No check-in, No discovery.*
 
 ## 3. Purpose

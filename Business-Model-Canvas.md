@@ -1,6 +1,6 @@
 # Business Model Canvas
 
-<img alt="IDEA" src="https://github.com/user-attachments/assets/f5ae22bf-2b10-41bd-bab9-53c6d0cbb533" />
+<img alt="IDEA" src="https://github.com/user-attachments/assets/b3aa0c2f-641b-4508-95c0-8787866d0ccd" />
 
 ## **1. IDEA (Ý tưởng)**
 ### PROBLEM (Vấn đề):   

@@ -44,4 +44,5 @@ Freemium Model: Giới hạn lượt "Flip" hoặc lượt thả Like mỗi ngà
 B2B Location Advertising: Hợp tác với các quán cà phê/sự kiện để làm điểm "Hotspot" (tài trợ voucher khi user check-in và match thành công tại quán).
 In-app Purchases: Bán các vật phẩm ảo, sticker giới hạn để sử dụng trong phòng Chat nhằm phá băng (ice-breakers) hiệu quả hơn.
 
-<img alt="IDEA" src="https://github.com/user-attachments/assets/a24780d2-7fbc-43e4-856c-2f4a5c38e8e4" />
+
+<img alt="IDEA" src="https://github.com/user-attachments/assets/f3e136ff-0407-4aab-a3e7-58d9612b2790" />

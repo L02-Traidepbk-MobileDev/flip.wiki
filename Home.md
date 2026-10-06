@@ -18,7 +18,7 @@ Flip là ứng dụng mobile giúp những người đang ở cùng một địa
 1. [Project Overview](Project-Overview)
 2. [Mobile Product Rationale](Mobile-Product-Rationale)
 3. [Critical Assumptions & Evidence Plan](Critical-Assumptions-&-Evidence-Plan)
-4. [User Research[(User-Research)
+4. [User Research](User-Research)
 5. [Market Research](Market-Research)
 6. [Evidence Evaluation & Product Decisions](Evidence-Evaluation-&-Product-Decisions)
 7. [Business Model Canvas](Business-Model-Canvas)

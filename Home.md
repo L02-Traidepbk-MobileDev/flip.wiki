@@ -23,12 +23,7 @@ Flip là ứng dụng mobile giúp những người đang ở cùng một địa
 6. [Market Research](Market-Research)
 7. [Evidence Evaluation & Product Decisions](Evidence-Evaluation-&-Product-Decisions)
 8. [Business Model Canvas](Business-Model-Canvas)
-9. [Impact-Effort Matrix](Impact-Effort-Matrix)
-10. [MVP Scope](MVP-Scope)
-11. [User Stories](User-Stories)
-12. [Critical User Flows](Critical-User-Flows)
-13. [Project Plan](Project-Plan)
-
----
-
-© 2026 Flip – Anonymous Location-based Social Matching
+9. [MVP Scope](MVP-Scope)
+10. [User Stories](User-Stories)
+11. [Critical User Flows](Critical-User-Flows)
+12. [Project Plan](Project-Plan)

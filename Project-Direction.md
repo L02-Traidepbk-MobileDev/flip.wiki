@@ -15,6 +15,8 @@ Tại các không gian học tập và sinh hoạt công cộng như thư viện
 
 Bên cạnh đó, các nền tảng mạng xã hội và ứng dụng hẹn hò hiện có cung cấp nhiều phương thức kết nối thông qua hồ sơ cá nhân, sở thích hoặc vị trí địa lý. Tuy nhiên, nhóm đặt ra câu hỏi liệu những phương thức này đã đáp ứng phù hợp nhu cầu bắt đầu tương tác giữa những người đang cùng hiện diện tại một địa điểm cụ thể hay chưa.
 
+Bên cạnh rào cản giao tiếp, việc kết nối với người chưa quen còn đặt ra những băn khoăn về mức độ tin cậy và an toàn. Mặc dù hình thức tương tác ẩn danh có thể giúp giảm áp lực về ngoại hình và hồ sơ cá nhân, việc thiếu thông tin về đối phương cũng có thể khiến người dùng e ngại khi thể hiện sự quan tâm hoặc bắt đầu trò chuyện. Vì vậy, một giải pháp kết nối phù hợp cần cân nhắc đồng thời khả năng tạo sự thoải mái trong tương tác và cảm giác an toàn của người sử dụng.
+
 Từ bối cảnh trên, Flip tập trung nghiên cứu vấn đề: **Làm thế nào để những người đang ở cùng một không gian vật lý có thể thể hiện sự quan tâm và bắt đầu kết nối một cách tự nhiên, ít áp lực giao tiếp trực diện, đồng thời bảo vệ quyền riêng tư?**
 
 Mức độ phổ biến của vấn đề và nhu cầu đối với một giải pháp mới sẽ được nhóm tiếp tục kiểm chứng thông qua nghiên cứu người dùng.
@@ -29,9 +31,9 @@ Trong giai đoạn thử nghiệm ban đầu (Pilot Phase), dự án tập trung
 - Các quán cà phê học tập trong và lân cận khuôn viên.
 - Các không gian sinh hoạt chung phù hợp với hoạt động kết nối xã hội.
 
-Việc lựa chọn nhóm sinh viên này giúp giới hạn phạm vi nghiên cứu trong một môi trường có các địa điểm sử dụng tương đối xác định, thuận tiện cho việc tiếp cận người tham gia và tổ chức thử nghiệm theo bối cảnh thực tế.
+Trong phạm vi nghiên cứu ban đầu, nhóm đặc biệt quan tâm đến những sinh viên thường xuyên dành thời gian tương đối dài tại các địa điểm cố định. Đặc điểm này phù hợp với việc nghiên cứu mô hình kết nối dựa trên các phiên check-in giới hạn thời gian, đồng thời tạo điều kiện thuận lợi cho việc tiếp cận người tham gia và tổ chức thử nghiệm.
 
-Nhóm không mặc định rằng tất cả sinh viên tại các địa điểm trên đều có nhu cầu làm quen người mới. Đây là một nội dung cần được tìm hiểu trong quá trình nghiên cứu.
+Nghiên cứu sẽ bao gồm cả những sinh viên từng có mong muốn làm quen người chưa biết nhưng ngần ngại bắt chuyện và những người không có nhu cầu tương tự, nhằm tìm hiểu sự khác biệt trong hành vi và xác định mức độ phổ biến thực tế của nhu cầu kết nối.
 
 ---
 
@@ -71,6 +73,8 @@ Giải pháp được xây dựng trên bốn nguyên tắc cốt lõi:
 - **Mutual Interest:** Kênh trò chuyện riêng tư chỉ được mở khi hai người cùng thể hiện sự quan tâm thông qua cơ chế Mutual Match.
 - **Privacy by Design:** Hệ thống không cung cấp tọa độ chính xác, khoảng cách chi tiết hoặc lộ trình di chuyển của người dùng khác trong trải nghiệm khám phá. Phiên check-in được giới hạn thời gian hiệu lực nhằm hạn chế việc duy trì khả năng khám phá vị trí trong thời gian dài.
 
+Bên cạnh giá trị kết nối xã hội, Flip còn xem xét khả năng mang lại giá trị sử dụng cá nhân thông qua tính năng Nhật ký check-in (Check-in History), cho phép người dùng lưu giữ và xem lại các khoảnh khắc đã chia sẻ. Nhóm đặt giả định rằng tính năng này có thể tạo thêm động lực sử dụng ứng dụng ngay cả khi người dùng chưa hình thành kết nối với người khác. Giá trị thực tế của tính năng sẽ được tiếp tục kiểm chứng trong quá trình nghiên cứu.
+
 Thông qua mô hình trên, Flip hướng tới việc tạo ra một cầu nối giữa tương tác trực tuyến và kết nối ngoài đời thực, giúp người dùng có thêm phương thức bắt đầu giao tiếp dựa trên bối cảnh chung.
 
 Giá trị thực tế của mô hình, mức độ chấp nhận cơ chế ẩn danh và sự sẵn sàng thực hiện thao tác check-in sẽ tiếp tục được đánh giá thông qua nghiên cứu và thử nghiệm.
@@ -89,8 +93,11 @@ Giá trị thực tế của mô hình, mức độ chấp nhận cơ chế ẩn
 ---
 
 ## 2.1.8. Project Direction Scope & Research Approach
-Định hướng cốt lõi của Flip là hỗ trợ kết nối xã hội ẩn danh giữa những người có phiên check-in hợp lệ tại cùng một địa điểm trong khoảng thời gian giới hạn.
+Trong giai đoạn đầu, Flip tập trung nghiên cứu và thử nghiệm mô hình kết nối xã hội ẩn danh theo địa điểm với nhóm sinh viên Đại học Bách Khoa tại các không gian học tập và sinh hoạt chung như thư viện, quán cà phê và khu tự học.
 
-Trong giai đoạn đầu, Flip tập trung kiểm chứng mô hình kết nối ẩn danh theo địa điểm với nhóm sinh viên Đại học Bách Khoa tại các không gian học tập và sinh hoạt chung.
+Quá trình nghiên cứu tập trung vào ba khía cạnh có thể ảnh hưởng trực tiếp đến định hướng phát triển sản phẩm:
+- **Giá trị sử dụng cá nhân (Single-player Value):** Liệu tính năng Nhật ký check-in có tạo đủ động lực để người dùng tiếp tục sử dụng Flip ngay cả khi chưa có Match?
+- **Mật độ người dùng (Critical Mass):** Liệu số lượng phiên check-in tại cùng địa điểm trong khoảng thời gian giới hạn có đủ để duy trì trải nghiệm khám phá và tương tác?
+- **Trải nghiệm kết nối ẩn danh (Anonymous & Moment-first Interaction):** Liệu việc khám phá thông qua hình ảnh khoảnh khắc và nội dung ngắn có tạo cảm giác thoải mái, thu hút sự quan tâm và đáp ứng nhu cầu về sự tin cậy, an toàn của người dùng so với cách tiếp cận dựa trên hồ sơ cá nhân?
 
-Nhóm sẽ nghiên cứu nhu cầu kết nối, hành vi hiện tại và mức độ chấp nhận cơ chế Photo-first & Anonymous. Kết quả thu thập được sẽ làm cơ sở để đánh giá các giả định quan trọng, điều chỉnh định hướng sản phẩm và xác định phạm vi MVP phù hợp với nguồn lực phát triển.
+Các khía cạnh trên sẽ được đánh giá thông qua nghiên cứu người dùng và các thử nghiệm phù hợp. Kết quả thu thập được sẽ là cơ sở để nhóm xem xét điều chỉnh trải nghiệm check-in, cơ chế khám phá và mức độ thông tin cá nhân cần hiển thị, đồng thời xác định phạm vi MVP phù hợp với nguồn lực phát triển.

@@ -1,6 +1,6 @@
-# 2.6. Existing Solutions and Alternatives
+# Existing Solutions and Alternatives
 
-## 2.6.1. Research Scope & Approach
+## 1. Research Scope & Approach
 Nghiên cứu các giải pháp hiện có và phương án thay thế (Existing Solutions and Alternatives) nhằm tìm hiểu những cách người dùng đang giải quyết nhu cầu khám phá, tiếp cận và kết nối với người chưa quen trong không gian công cộng.
 
 Dựa trên kết quả Market Research và User Research tại mục 2.5, nhóm xem xét hai nhóm giải pháp:
@@ -13,7 +13,7 @@ Thông tin giới thiệu, tính năng, điểm mạnh và điểm yếu của t
 
 ---
 
-## 2.6.2. Existing Applications Comparison
+## 2. Existing Applications Comparison
 
 ### Comparative Analysis
 Bảng sau tổng hợp những đặc điểm chính của năm ứng dụng đã nghiên cứu và đối chiếu với mô hình Flip được đề xuất.
@@ -54,7 +54,7 @@ Vì vậy, Flip không nên xem Like/Pass, Mutual Matching, Chat hoặc chia s�
 
 ---
 
-## 2.6.3. Current User Alternatives
+## 3. Current User Alternatives
 
 Bên cạnh các ứng dụng chuyên biệt, nghiên cứu người dùng tại mục 2.5.1 ghi nhận những phương án mà người tham gia từng sử dụng để tiếp cận hoặc tìm hiểu người đã gặp ngoài đời.
 
@@ -79,7 +79,7 @@ Như vậy, những phương án hiện tại không chỉ là đối thủ thay
 
 ---
 
-## 2.6.4. Market Gaps & Opportunities
+## 4. Market Gaps & Opportunities
 
 Từ quá trình so sánh, nhóm xác định ba khoảng trống tiềm năng liên quan đến tình huống kết nối mà Flip hướng tới.
 
@@ -128,7 +128,7 @@ Việc hiển thị địa điểm check-in vẫn có thể làm phát sinh rủ
 
 ---
 
-## 2.6.5. Strategic Insights & Product Implications
+## 5. Strategic Insights & Product Implications
 
 Các kết quả so sánh được tổng hợp thành những bài học có khả năng ảnh hưởng đến quyết định thiết kế và phạm vi sản phẩm Flip.
 
@@ -158,7 +158,7 @@ Flip không hướng tới việc thay thế toàn bộ các ứng dụng Dating
 
 ---
 
-## 2.6.6. Research Limitations & Conclusion
+## 6. Research Limitations & Conclusion
 
 ### Research Limitations
 Quá trình phân tích các giải pháp hiện có có những hạn chế sau:

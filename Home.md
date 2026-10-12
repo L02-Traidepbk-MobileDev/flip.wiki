@@ -25,5 +25,5 @@ Flip là ứng dụng mobile giúp những người đang ở cùng một địa
 8. [Business Model Canvas](Business-Model-Canvas)
 9. [MVP Scope](MVP-Scope)
 10. [User Stories](User-Stories)
-11. [Critical User Flows](Critical-User-Flows)
+11. [User Flows](User-Flows)
 12. [Project Plan](Project-Plan)

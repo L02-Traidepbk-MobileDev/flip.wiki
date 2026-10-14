@@ -12,14 +12,15 @@
 ### User story 2: **Là một** người đang ở tại một địa điểm, **tôi muốn** chụp lại khoảnh khắc, **để có thể** chia sẻ với những người xung quanh và giữ lại làm kỷ niệm.
 
 
-| Nhóm      | Tiêu chí                  | Kết quả chấp nhận                                    |
-| --------- | ------------------------- | ---------------------------------------------------- |
-| Chia sẻ   | Đã chụp ảnh check-in      | Những người xung quanh cùng chỗ xem được ảnh đó |
-| Lấy vị trí | Người chụp ảnh để check-in | Vị trí hiện tại được lấy đúng lúc chụp 
-| Không lấy được vị trí | Lúc chụp, người từ chối quyền vị trí hoặc vị trí không đọc được | Ảnh không được đăng |
-| Lưu lại   | Đăng ảnh thành công       | Ảnh nằm trong danh sách kỷ niệm của người đã chụp    |
-| Thiếu ảnh | Không có ảnh              | Không chia sẻ và không lưu được                      |
-| Hủy       | Người dừng trước khi đăng | Không ai thấy ảnh, và ảnh không được lưu             |
+| Nhóm | Tiêu chí | Kết quả chấp nhận |
+| --- | --- | --- |
+| Chưa đăng | Đã chụp ảnh check-in nhưng chưa bấm Đăng | Chưa lấy vị trí. Ảnh chưa được chia sẻ và chưa được lưu |
+| Lấy vị trí | Đã có ảnh và bấm Đăng | Lúc đó mới lấy vị trí hiện tại, rồi gắn ảnh với vị trí vừa lấy |
+| Chia sẻ | Đăng thành công | Những người có khoảnh khắc gắn cùng vị trí đó xem được ảnh |
+| Lưu lại | Đăng thành công | Ảnh nằm trong danh sách kỷ niệm của người đã chụp, kèm vị trí lúc đăng |
+| Không lấy được vị trí | Bấm Đăng nhưng không lấy được vị trí hiện tại | Ảnh không được đăng. Không ai thấy, và ảnh không được lưu |
+| Thiếu ảnh | Không có ảnh | Không lấy vị trí và không đăng được |
+| Hủy | Người dừng trước khi đăng | Không lấy vị trí. Không ai thấy ảnh, và ảnh không được lưu |
 
 
 ### User story 3: **Là một** người đang chia sẻ khoảnh khắc, **tôi muốn** gắn một caption về mood của mình, **để có thể** chia sẽ với người khác.
@@ -133,5 +134,4 @@
 | Đã hết hạn với người khác | Khoảnh khắc đã quá 2 giờ          | Vẫn còn trong danh sách của người đã đăng                    |
 | Người khác                | Một người khác đang xem           | Không mở được danh sách khoảnh khắc của người này            |
 | Chưa check-in             | Tài khoản chưa có khoảnh khắc nào | Thấy là chưa có khoảnh khắc để xem lại                       |
-
 

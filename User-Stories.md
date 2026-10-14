@@ -14,7 +14,9 @@
 
 | Nhóm      | Tiêu chí                  | Kết quả chấp nhận                                    |
 | --------- | ------------------------- | ---------------------------------------------------- |
-| Chia sẻ   | Đã chụp ảnh check in      | Những người xung quanh cùng địa điểm xem được ảnh đó |
+| Chia sẻ   | Đã chụp ảnh check-in      | Những người xung quanh cùng chỗ xem được ảnh đó |
+| Lấy vị trí | Người chụp ảnh để check-in | Vị trí hiện tại được lấy đúng lúc chụp 
+| Không lấy được vị trí | Lúc chụp, người từ chối quyền vị trí hoặc vị trí không đọc được | Ảnh không được đăng |
 | Lưu lại   | Đăng ảnh thành công       | Ảnh nằm trong danh sách kỷ niệm của người đã chụp    |
 | Thiếu ảnh | Không có ảnh              | Không chia sẻ và không lưu được                      |
 | Hủy       | Người dừng trước khi đăng | Không ai thấy ảnh, và ảnh không được lưu             |
@@ -131,3 +133,5 @@
 | Đã hết hạn với người khác | Khoảnh khắc đã quá 2 giờ          | Vẫn còn trong danh sách của người đã đăng                    |
 | Người khác                | Một người khác đang xem           | Không mở được danh sách khoảnh khắc của người này            |
 | Chưa check-in             | Tài khoản chưa có khoảnh khắc nào | Thấy là chưa có khoảnh khắc để xem lại                       |
+
+

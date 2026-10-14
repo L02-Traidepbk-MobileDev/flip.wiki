@@ -1,1 +1,1 @@
-© 2026 Flip – Anonymous Location-based Social Matching
+© Flip – Anonymous Location-based Social Matching

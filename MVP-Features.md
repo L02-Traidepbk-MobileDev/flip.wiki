@@ -19,23 +19,16 @@ Flip đề xuất giải pháp kết nối dựa trên địa điểm thực t�
 
 ## 2. Các tính năng cốt lõi của MVP
 
-<html>
-<body>
-<!--StartFragment-->
-Tính năng | Mô tả
--- | --
-Authentication | Đăng ký, đăng nhập và quản lý phiên sử dụng.
-Location Verification & Geofence | Xác minh vị trí thiết bị nằm trong phạm vi cho phép của địa điểm check-in.
-Check-in & Moment Posting | Check-in tại địa điểm hợp lệ, đăng hình ảnh kèm Micro-caption tối đa 50 ký tự.
-Anonymous Discovery Deck | Khám phá các Moment còn hiệu lực của người khác tại cùng địa điểm, không công khai danh tính.
-Like / Pass | Thể hiện sự quan tâm hoặc bỏ qua một Moment.
-Mutual Matching | Tạo Match khi hai người cùng Like Moment của nhau.
-1-to-1 Chat | Cho phép hai người đã Match nhắn tin riêng.
-Basic Privacy & Safety | Bảo vệ thông tin vị trí, hạn chế tiết lộ danh tính và hỗ trợ Report/Block để kiểm soát tương tác không mong muốn.
-
-<!--EndFragment-->
-</body>
-</html>
+| Tính năng | Mô tả |
+|---|---|
+| **Authentication** | Đăng ký, đăng nhập và quản lý phiên sử dụng. |
+| **Location Verification & Geofence** | Xác minh vị trí thiết bị nằm trong phạm vi cho phép của địa điểm check-in. |
+| **Check-in & Moment Posting** | Check-in tại địa điểm hợp lệ, đăng hình ảnh kèm Micro-caption tối đa 50 ký tự. |
+| **Anonymous Discovery Deck** | Khám phá các Moment còn hiệu lực của người khác tại cùng địa điểm, không công khai danh tính. |
+| **Like / Pass** | Thể hiện sự quan tâm hoặc bỏ qua một Moment. |
+| **Mutual Matching** | Tạo Match khi hai người cùng Like Moment của nhau. |
+| **1-to-1 Chat** | Cho phép hai người đã Match nhắn tin riêng. |
+| **Basic Privacy & Safety** | Bảo vệ thông tin vị trí, hạn chế tiết lộ danh tính và hỗ trợ Report/Block để kiểm soát tương tác không mong muốn. |
 
 ---
 
@@ -50,7 +43,7 @@ Impact–Effort Matrix được sử dụng để xác định tính năng nào 
 
 Nhóm sử dụng Impact–Effort Matrix để xem xét mức độ đóng góp vào giá trị sản phẩm và công sức triển khai, đồng thời phân loại phạm vi MVP như sau:
 
-![Impact–Effort Matrix của Flip](https://github.com/user-attachments/assets/a767c5df-a1f3-4cd2-82da-0d6cfeb4eb79)
+![Impact–Effort Matrix của Flip](<img width="3375" height="3294" alt="Impact-Effort Matrix" src="https://github.com/user-attachments/assets/dd86d540-e59f-4b40-a43a-0731df56196b" />)
 
 Location Verification, Check-in và Anonymous Discovery có tác động lớn đến giá trị khác biệt của Flip. Matching và Chat cần thiết để hoàn thiện luồng kết nối, trong khi Push Notification có thể triển khai sau nếu nguồn lực hạn chế.
 
@@ -79,18 +72,11 @@ Các yêu cầu Privacy & Safety cần được tích hợp xuyên suốt quá t
 
 MVP không chỉ nhằm kiểm tra chức năng hoạt động mà còn giúp nhóm kiểm chứng những giả định quan trọng về mô hình Flip.
 
-<html>
-<body>
-<!--StartFragment-->
-Giả định | Nội dung kiểm chứng
--- | --
-A2 – Critical Mass (P1) | Có đủ người check-in tại cùng địa điểm và thời gian để duy trì Discovery Deck hay không?
-A3 – Moment-first Interaction (P2) | Người dùng có sẵn sàng đăng Moment và tương tác Like/Pass dựa trên nội dung khoảnh khắc không?
-A1 – Single-player Value (P3) | Check-in History có mang lại giá trị khi người dùng chưa có Match không?
-
-<!--EndFragment-->
-</body>
-</html>
+| Giả định | Nội dung kiểm chứng |
+|---|---|
+| **A2 – Critical Mass (P1)** | Có đủ người check-in tại cùng địa điểm và thời gian để duy trì Discovery Deck hay không? |
+| **A3 – Moment-first Interaction (P2)** | Người dùng có sẵn sàng đăng Moment và tương tác Like/Pass dựa trên nội dung khoảnh khắc không? |
+| **A1 – Single-player Value (P3)** | Check-in History có mang lại giá trị khi người dùng chưa có Match không? |
 
 Các chỉ số dự kiến theo dõi:
 - Average Available Cards: Số Card khả dụng trung bình mỗi phiên Discovery

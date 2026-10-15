@@ -1,38 +1,41 @@
 # MVP Features
 
-> MVP của Flip tập trung vào một mục tiêu cốt lõi: Giúp những người đang ở cùng một địa điểm có thể khám phá và kết nối với nhau một cách tự nhiên, ít áp lực và vẫn bảo vệ quyền riêng tư.
+MVP của Flip tập trung vào việc giúp những người đang hoặc vừa có mặt tại cùng một địa điểm khám phá và kết nối với nhau thông qua các khoảnh khắc check-in ẩn danh.
+
 ---
 
 ## 1. Vấn đề cốt lõi cần giải quyết
 
 Người dùng có thể muốn làm quen với một người đang ở cùng không gian nhưng:
 
-- Ngại trực tiếp bắt chuyện.
-- Sợ bị từ chối.
-- Không biết người kia có muốn tương tác hay không.
-- Không muốn tiết lộ danh tính hoặc vị trí chính xác ngay từ đầu.
-- Các dating app hiện tại thường tìm người trong phạm vi quá rộng, thiếu cảm giác **“người đang ở ngay đây”**.
+- Ngại chủ động bắt chuyện hoặc sợ bị từ chối
+- Không biết đối phương có muốn kết nối hay không
+- Thiếu chủ đề chung để bắt đầu trò chuyện
+- Lo ngại về quyền riêng tư và an toàn khi tương tác với người lạ
 
-MVP của Flip tập trung vào:
-
-- Xác nhận người dùng thực sự đang ở địa điểm.
-- Cho phép đăng và xem các khoảnh khắc ẩn danh.
-- Cho phép thể hiện sự quan tâm thông qua **Like / Pass**.
-- Chỉ tạo kết nối khi hai bên cùng quan tâm.
-- Cho phép trò chuyện sau khi hai người **Match**.
+Flip đề xuất giải pháp kết nối dựa trên địa điểm thực tế, sử dụng hình ảnh khoảnh khắc làm điểm bắt đầu tương tác và chỉ mở cuộc trò chuyện khi hai bên cùng quan tâm.
 
 ---
 
 ## 2. Các tính năng cốt lõi của MVP
 
-| Tính năng | Mô tả | Vì sao cần có trong MVP |
-| --- | --- | --- |
-| **Authentication – Xác thực người dùng** | Cho phép người dùng đăng ký, đăng nhập và duy trì phiên sử dụng. | Cần thiết để quản lý check-in, lượt thích, match, chat và dữ liệu của từng người dùng. |
-| **Location Verification & Geofence – Xác thực vị trí** | Sử dụng GPS để kiểm tra người dùng có thực sự nằm trong khu vực cho phép của một địa điểm hay không. | Là chức năng cốt lõi giúp Flip khác với các ứng dụng tìm kiếm người dùng trong bán kính rộng. |
-| **Check-in & Moment Posting – Check-in và đăng khoảnh khắc** | Sau khi vị trí được xác nhận, người dùng có thể check-in và đăng một hình ảnh hoặc khoảnh khắc tại địa điểm đó. | Tạo nội dung để những người khác tại cùng địa điểm có thể khám phá và tương tác. |
-| **Anonymous Flip Deck – Khám phá khoảnh khắc ẩn danh** | Hiển thị các khoảnh khắc của những người đang hoặc vừa check-in tại cùng địa điểm nhưng chưa tiết lộ danh tính. | Đây là cơ chế khám phá chính của Flip, dựa trên khoảnh khắc thay vì hồ sơ cá nhân. |
-| **Like / Pass & Mutual Matching – Like, Pass và ghép đôi** | Người dùng có thể Like hoặc Pass một khoảnh khắc. Khi hai người cùng Like nhau, hệ thống tạo Match. | Đảm bảo hai bên đều có sự quan tâm trước khi cho phép giao tiếp trực tiếp. |
-| **1-to-1 Chat – Trò chuyện 1-1** | Cho phép hai người đã Match nhắn tin trực tiếp với nhau. | Hoàn thiện quá trình từ khám phá ẩn danh đến kết nối và giao tiếp thực tế. |
+<html>
+<body>
+<!--StartFragment-->
+Tính năng | Mô tả
+-- | --
+Authentication | Đăng ký, đăng nhập và quản lý phiên sử dụng.
+Location Verification & Geofence | Xác minh vị trí thiết bị nằm trong phạm vi cho phép của địa điểm check-in.
+Check-in & Moment Posting | Check-in tại địa điểm hợp lệ, đăng hình ảnh kèm Micro-caption tối đa 50 ký tự.
+Anonymous Discovery Deck | Khám phá các Moment còn hiệu lực của người khác tại cùng địa điểm, không công khai danh tính.
+Like / Pass | Thể hiện sự quan tâm hoặc bỏ qua một Moment.
+Mutual Matching | Tạo Match khi hai người cùng Like Moment của nhau.
+1-to-1 Chat | Cho phép hai người đã Match nhắn tin riêng.
+Basic Privacy & Safety | Bảo vệ thông tin vị trí, hạn chế tiết lộ danh tính và hỗ trợ Report/Block để kiểm soát tương tác không mong muốn.
+
+<!--EndFragment-->
+</body>
+</html>
 
 ---
 
@@ -45,43 +48,13 @@ Impact–Effort Matrix được sử dụng để xác định tính năng nào 
 
 ### Impact–Effort Matrix
 
+Nhóm sử dụng Impact–Effort Matrix để xem xét mức độ đóng góp vào giá trị sản phẩm và công sức triển khai, đồng thời phân loại phạm vi MVP như sau:
+
 ![Impact–Effort Matrix của Flip](https://github.com/user-attachments/assets/a767c5df-a1f3-4cd2-82da-0d6cfeb4eb79)
 
-### Quick Wins – Authentication + Like / Pass
+Location Verification, Check-in và Anonymous Discovery có tác động lớn đến giá trị khác biệt của Flip. Matching và Chat cần thiết để hoàn thiện luồng kết nối, trong khi Push Notification có thể triển khai sau nếu nguồn lực hạn chế.
 
-Các tính năng này có mức độ triển khai tương đối thấp nhưng cần thiết cho trải nghiệm cơ bản của ứng dụng. 
-
-**Ưu tiên triển khai sớm.**
-
-### Strategic Core – Location Verification + Anonymous Flip Deck
-
-Đây là hai tính năng tạo nên sự khác biệt lớn nhất của Flip.
-
-Nếu không có Location Verification và Anonymous Flip Deck, Flip sẽ mất đi ý tưởng Same place + Same time + Anonymous discovery và trở nên gần giống các ứng dụng social/dating thông thường.
-
-Đây là cốt lõi của MVP, có Impact rất cao nhưng cũng yêu cầu Effort cao hơn.
-
-### Must Have – Check-in + Mutual Matching + Chat
-
-Đây là các tính năng cần thiết để hoàn thiện core flow của Flip.
-
-- Check-in xác nhận sự hiện diện của người dùng tại địa điểm.
-- Mutual Matching xác nhận sự quan tâm từ cả hai phía.
-- Chat cho phép hai người bắt đầu kết nối trực tiếp sau khi Match.
-
-**Bắt buộc phải có trong phiên bản MVP.**
-
-### Growth Feature – Push Notification
-
-Push Notification giúp thông báo cho người dùng khi có:
-
-- Like mới.
-- Match mới.
-- Tin nhắn mới.
-
-Tính năng này giúp cải thiện khả năng người dùng quay lại ứng dụng nhưng không quyết định giá trị cốt lõi của MVP.
-
-**Triển khai nếu nguồn lực và thời gian cho phép.**
+Check-in History chưa được xem là tính năng bắt buộc vì giả định A1 – Single-player Value vẫn cần tiếp tục kiểm chứng.
 
 ---
 
@@ -89,74 +62,52 @@ Tính năng này giúp cải thiện khả năng người dùng quay lại ứng
 
 Thứ tự phát triển các tính năng được đề xuất như sau:
 
-1. **Authentication**
-2. **Location Verification & Geofence**
-3. **Check-in & Moment Posting**
-4. **Anonymous Flip Deck**
-5. **Like / Pass**
-6. **Mutual Matching**
-7. **1-to-1 Chat**
-8. **Push Notification** *(nếu còn thời gian)*
+1. Authentication
+2. Location Verification & Geofence
+3. Check-in & Moment Posting
+4. Anonymous Flip Deck
+5. Like / Pass
+6. Mutual Matching
+7. 1-to-1 Chat
+8. Push Notification *(nếu còn thời gian)*
 
-Thứ tự này giúp nhóm xây dựng ứng dụng theo đúng dependency của core flow thay vì phát triển các module rời rạc.
-
-Luồng phát triển chính: **Authentication → Location → Check-in → Discovery → Interaction → Match → Chat**
+Các yêu cầu Privacy & Safety cần được tích hợp xuyên suốt quá trình phát triển, không để đến giai đoạn cuối.
 
 ---
 
-## 5. Những tính năng không đưa vào MVP
+## 5. MVP Validation
 
-Các tính năng sau chưa được đưa vào phiên bản MVP vì không cần thiết để kiểm chứng giá trị cốt lõi ban đầu hoặc yêu cầu Effort tương đối cao:
+MVP không chỉ nhằm kiểm tra chức năng hoạt động mà còn giúp nhóm kiểm chứng những giả định quan trọng về mô hình Flip.
 
-- Background GPS Tracking
-- Real-time User Map
-- Social Feed
-- Follower / Following
-- Group Chat
-- Voice Call
-- Video Call
-- Venue Booking
-- Navigation
-- Complex AI Recommendation
-- Advanced Profile Customization
+<html>
+<body>
+<!--StartFragment-->
+Giả định | Nội dung kiểm chứng
+-- | --
+A2 – Critical Mass (P1) | Có đủ người check-in tại cùng địa điểm và thời gian để duy trì Discovery Deck hay không?
+A3 – Moment-first Interaction (P2) | Người dùng có sẵn sàng đăng Moment và tương tác Like/Pass dựa trên nội dung khoảnh khắc không?
+A1 – Single-player Value (P3) | Check-in History có mang lại giá trị khi người dùng chưa có Match không?
 
-Việc giới hạn phạm vi giúp nhóm tập trung nguồn lực vào những chức năng quan trọng nhất.
+<!--EndFragment-->
+</body>
+</html>
 
-Mục tiêu của Flip trong giai đoạn MVP không phải xây dựng một mạng xã hội hoàn chỉnh mà là kiểm chứng: **Location Verification → Anonymous Discovery → Mutual Matching**
+Các chỉ số dự kiến theo dõi:
+- Average Available Cards: Số Card khả dụng trung bình mỗi phiên Discovery
+- Empty Deck Rate: Tỷ lệ phiên Discovery không có Card
+- Moment Posting Rate: Mức độ người dùng tham gia đăng khoảnh khắc
+- Like / Match / Chat Rate: Mức độ tương tác và hình thành kết nối
+
+Nhóm sử dụng ngưỡng tham chiếu ban đầu là trung bình 3 Card khả dụng mỗi phiên Discovery để nghiên cứu Critical Mass. Đây là tiêu chí cần kiểm chứng, không phải điều kiện bắt buộc để người dùng được khám phá.
 
 ---
 
 ## 6. Tóm tắt chiến lược MVP
 
-Phiên bản MVP đầu tiên của Flip sẽ thực hiện một luồng trải nghiệm hoàn chỉnh: **Đăng nhập → Xác thực vị trí → Check-in → Đăng khoảnh khắc → Xem khoảnh khắc ẩn danh → Like / Pass → Match → Chat**
+Phiên bản MVP đầu tiên của Flip sẽ thực hiện một luồng trải nghiệm hoàn chỉnh: **Authentication → Location Verification → Check-in → Post Moment → Anonymous Discovery → Like/Pass → Mutual Match → Chat.**
 
-Mục tiêu của MVP là:
+MVP của Flip ưu tiên xây dựng một trải nghiệm kết nối hoàn chỉnh, tập trung kiểm chứng giá trị của mô hình Same Place + Same Time + Anonymous Discovery.
 
-- Kiểm chứng liệu người dùng có hứng thú khám phá những người đang ở cùng địa điểm hay không.
-- Kiểm chứng mô hình **Photo-first & Anonymous**.
-- Kiểm chứng giá trị của mô hình **Same place + Same time**.
-- Đo lường mức chuyển đổi từ **Check-in → Like → Match → Chat**.
-- Thu thập phản hồi của người dùng để xác định các tính năng cần phát triển trong những phiên bản tiếp theo.
+Trong giai đoạn đầu, nhóm ưu tiên kiểm chứng A2 – Critical Mass và A3 – Moment-first Interaction, đồng thời bảo đảm các yêu cầu cơ bản về Privacy & Safety.
 
----
-
-## MVP Core Flow
-
-```text
-Đăng nhập
-    ↓
-Xác thực vị trí
-    ↓
-Check-in
-    ↓
-Đăng khoảnh khắc
-    ↓
-Anonymous Flip Deck
-    ↓
-Like / Pass
-    ↓
-Mutual Like
-    ↓
-Match
-    ↓
-1-to-1 Chat
+Mục tiêu là xác định liệu Flip có thực sự tạo ra cơ hội kết nối có giá trị trước khi mở rộng thành một nền tảng mạng xã hội với nhiều chức năng bổ sung.

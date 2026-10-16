@@ -1,14 +1,14 @@
-# 2.1. Project Direction - FLIP
+# Project Direction - FLIP
 
-## 2.1.1. Project Name
+## 1. Project Name
 Flip – Anonymous Location-based Social Matching
 
-## 2.1.2. Project Slogan
+## 2. Project Slogan
 > No check-in, No discovery.
 
 ---
 
-## 2.1.3. Problem Statement
+## 3. Problem Statement
 Tại các không gian học tập và sinh hoạt công cộng như thư viện, quán cà phê hoặc khu tự học, nhiều cá nhân cùng hiện diện trong một khoảng không gian và thời gian nhất định nhưng không phải lúc nào cũng có cơ hội hoặc bối cảnh phù hợp để thiết lập tương tác.
 
 Đối với sinh viên và người trẻ có nhu cầu mở rộng kết nối xã hội, việc chủ động bắt chuyện với người chưa quen có thể gặp phải những rào cản tâm lý như sự e ngại, lo sợ bị từ chối hoặc thiếu chủ đề mở đầu tự nhiên. Trong một số tình huống, người dùng có thể lựa chọn bỏ qua cơ hội làm quen dù có sự quan tâm đến những người xung quanh.
@@ -23,7 +23,7 @@ Mức độ phổ biến của vấn đề và nhu cầu đối với một gi�
 
 ---
 
-## 2.1.4. Target Users
+## 4. Target Users
 Flip hướng đến sinh viên và người trẻ có nhu cầu mở rộng kết nối xã hội, đặc biệt là những cá nhân gặp khó khăn hoặc cảm thấy không thoải mái khi chủ động bắt chuyện với người chưa quen trong môi trường thực tế.
 
 Trong giai đoạn thử nghiệm ban đầu (Pilot Phase), dự án tập trung vào sinh viên **Trường Đại học Bách Khoa – ĐHQG-HCM**, đặc biệt là những người thường xuyên dành thời gian tại các địa điểm như:
@@ -37,7 +37,7 @@ Nghiên cứu sẽ bao gồm cả những sinh viên từng có mong muốn làm
 
 ---
 
-## 2.1.5. Problem Context & Current User Behavior
+## 5. Problem Context & Current User Behavior
 
 ### Problem Context
 Bối cảnh nghiên cứu tập trung vào những tình huống người dùng đang học tập, làm việc hoặc nghỉ ngơi tại các không gian chung, nơi họ có thể gặp những người chưa quen nhưng chưa có cơ hội hoặc lý do phù hợp để bắt đầu tương tác.
@@ -62,7 +62,7 @@ Nghiên cứu sẽ làm rõ người dùng đang ưu tiên phương thức nào,
 
 ---
 
-## 2.1.6. Proposed Solution Direction
+## 6. Proposed Solution Direction
 
 Flip được định hướng là ứng dụng di động hỗ trợ kết nối xã hội ẩn danh dựa trên địa điểm thực tế (Anonymous Location-based Social Matching). Thay vì tập trung vào hồ sơ cá nhân, Flip cho phép người dùng khám phá và thể hiện sự quan tâm thông qua hình ảnh khoảnh khắc và nội dung ngắn tại cùng một địa điểm.
 
@@ -103,7 +103,7 @@ Thông qua mô hình trên, Flip hướng tới việc giúp người dùng bắ
 
 ---
 
-## 2.1.7. Project Goals
+## 7. Project Goals
 1. **Location-based Discovery:** Hỗ trợ người dùng khám phá các phiên check-in hợp lệ tại cùng một địa điểm thực tế trong khoảng thời gian giới hạn.
 2. **Reduce Social Barriers:** Tạo phương thức thể hiện sự quan tâm trước khi bắt đầu giao tiếp trực tiếp, hướng tới việc giảm áp lực khi làm quen.
 3. **Content-first Interaction:** Xây dựng trải nghiệm khám phá tập trung vào khoảnh khắc và nội dung chia sẻ thay vì ưu tiên hồ sơ cá nhân.
@@ -114,7 +114,7 @@ Thông qua mô hình trên, Flip hướng tới việc giúp người dùng bắ
 
 ---
 
-## 2.1.8. Project Direction Scope & Research Approach
+## 8. Project Direction Scope & Research Approach
 
 Trong giai đoạn đầu, Flip tập trung nghiên cứu và thử nghiệm mô hình kết nối xã hội ẩn danh theo địa điểm với nhóm sinh viên Đại học Bách Khoa tại các không gian học tập và sinh hoạt chung như thư viện, quán cà phê và khu tự học.
 

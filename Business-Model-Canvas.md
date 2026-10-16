@@ -9,7 +9,7 @@ Người trẻ (đặc biệt là nhóm hướng nội) có rào cản tâm lý 
 Các dating app hiện có chưa đáp ứng tốt nhu cầu kết nối tại cùng địa điểm và thời điểm.
 
 ### SOLUTION (Giải pháp):   
-Ứng dụng mobile "Same place / Same time" dựa trên Location Services, cho phép người dùng check-in ẩn danh bằng một bức ảnh chụp khoảnh khắc tại địa điểm đó (tự xóa sau một khoảng thời gian, ví dụ 2 tiếng), kết nối thông qua việc lật thẻ ảnh (Flip) và yêu cầu Mutual Match (cùng Like) để mở khóa phòng Chat.
+Ứng dụng mobile "Same place / Same time" dựa trên Location Services, cho phép người dùng check-in ẩn danh bằng một bức ảnh chụp khoảnh khắc tại địa điểm đó (tự xóa sau một khoảng thời gian(TTL) 2 tiếng), kết nối thông qua việc lật thẻ ảnh (Flip) và yêu cầu Mutual Match (cùng Like) để mở khóa phòng Chat.
 
 ### VALUE (Giá trị mang lại):   
 Giảm áp lực khi chủ động tiếp cận và giúp người dùng nhận biết sự quan tâm từ 2 phía trước khi trò chuyện.
@@ -19,7 +19,11 @@ Cho phép khám phá qua một khoảnh khắc thay vì xem hồ sơ cá nhân �
 ## **2. SELL (Bán hàng & Người dùng)**
 
 ### CUSTOMER/USER (Khách hàng/Người dùng):   
-Độ tuổi: 18 - 35 (Sinh viên, người đi làm).
+
+* Primary users:
+Sinh viên hoặc người đi làm từ 18-25 tuổi.
+* Potential users:
+Người đi làm từ 25-35 tuổi.
 
 Tính cách: Hướng nội đến trung tính (ambivert), ngần ngại giao tiếp lạnh (cold approach).
 
@@ -33,6 +37,7 @@ Tính khan hiếm và cấp bách nhờ Time-to-Live (TTL) của bức ảnh k�
 ### METRICS (Chỉ số đo lường):   
 
 * Primary Metrics – Critical Mass:
+Số card khả dụng trung bình khi check-in hợp lệ.
 
 Tỷ lệ card deck trống.
 
@@ -57,11 +62,13 @@ Offline (Context-driven): Đặt standee/QR code trực tiếp tại các thư v
 Online (Community-driven): Seeding trên các diễn đàn sinh viên, group confession, các hội nhóm review quán cà phê học tập/làm việc tại TP.HCM.
 
 ### COSTS (Chi phí):   
-Chi phí hạ tầng server, cơ sở dữ liệu lưu trữ ảnh (tạm thời) và duy trì Push Notifications. 
+Chi phí thiết kế, phát triển và kiểm thử ứng dụng di động, backend và chat thời gian thực.
 
-Chi phí API dịch vụ định vị (chi phí dịch vụ định vị và bản đồ).
+Chi phí máy chủ, lưu trữ và xử lý ảnh tạm thời, cơ chế tự xóa dữ liệu, dịch vụ định vị và thông báo đẩy.
 
-Chi phí thiết kế, phát triển (App Design/Development) và Marketing in ấn POSM cho giai đoạn Pilot.
+Chi phí bảo mật, bảo vệ dữ liệu cá nhân, kiểm duyệt nội dung và xử lý báo cáo hoặc hành vi lạm dụng.
+
+Chi phí tổ chức Pilot, in QR/standee, hoạt động cộng đồng và hỗ trợ đối tác địa điểm.
 
 ### REVENUE (Doanh thu dự kiến): 
 Freemium Model: Giới hạn lượt "Flip" hoặc lượt thả Like mỗi ngày; thu phí Subscription để mở khóa lượt xem không giới hạn.

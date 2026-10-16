@@ -1,5 +1,3 @@
-## Existing Solutions and Alternatives
-
 ### 1. Research Scope & Approach
 Nghiên cứu nhằm tìm hiểu những giải pháp người dùng đang sử dụng để khám phá và kết nối với người chưa quen, từ đó xác định những nhu cầu đã được đáp ứng và cơ hội phát triển cho Flip.
 

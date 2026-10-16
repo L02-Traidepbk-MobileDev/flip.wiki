@@ -1,6 +1,6 @@
-## 2.6. Existing Solutions and Alternatives
+## Existing Solutions and Alternatives
 
-### 2.6.1. Research Scope & Approach
+### 1. Research Scope & Approach
 Nghiên cứu nhằm tìm hiểu những giải pháp người dùng đang sử dụng để khám phá và kết nối với người chưa quen, từ đó xác định những nhu cầu đã được đáp ứng và cơ hội phát triển cho Flip.
 
 Dựa trên Market Research và User Research tại mục 2.5, nhóm phân tích hai nhóm giải pháp:
@@ -11,7 +11,7 @@ Phần này tập trung so sánh các giải pháp, đánh giá điểm mạnh, 
 
 ---
 
-### 2.6.2. Existing Applications Comparison
+### 2. Existing Applications Comparison
 
 #### Comparative Analysis
 | Criteria | Tinder | Bumble | Happn | Litmatch | Locket | Flip (Proposed) |
@@ -40,7 +40,7 @@ Vì vậy, Like/Pass, Matching và Moment Sharing không phải những chức n
 
 ---
 
-### 2.6.3. Current User Alternatives
+### 3. Current User Alternatives
 
 Kết quả User Research tại mục 2.5.1 cho thấy người tham gia đã sử dụng những phương án như bắt chuyện trực tiếp, Facebook/Instagram, nhờ bạn bè hoặc Group/Confession để kết nối với người khác.
 
@@ -60,7 +60,7 @@ Tuy nhiên, không phải người dùng nào cũng thường xuyên có nhu c�
 
 ---
 
-### 2.6.4. Market Gaps & Opportunities
+### 4. Market Gaps & Opportunities
 
 Từ việc so sánh các ứng dụng và phương án thay thế hiện có, nhóm xác định ba khoảng trống tiềm năng:
 
@@ -83,7 +83,7 @@ Từ việc so sánh các ứng dụng và phương án thay thế hiện có, n
 
 ---
 
-### 2.6.5. Strategic Insights & Product Implications
+### 5. Strategic Insights & Product Implications
 
 | Lesson Learned | Product Implication |
 | :--- | :--- |
@@ -103,7 +103,7 @@ $$\text{Same Place Check-in} + \text{Anonymous Moment-first} + \text{Mutual Matc
 
 ---
 
-### 2.6.6. Research Limitations & Conclusion
+### 6. Research Limitations & Conclusion
 
 #### Research Limitations
 Phân tích chủ yếu dựa trên đặc điểm các ứng dụng hiện có và khảo sát 42 phản hồi. Mẫu khảo sát còn hạn chế về tính đại diện, phần lớn người tham gia chưa có trải nghiệm với Dating/Social Discovery App và nhóm chưa trực tiếp đánh giá hành vi sử dụng Flip.

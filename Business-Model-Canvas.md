@@ -29,10 +29,10 @@ Tính cách: Hướng nội đến trung tính (ambivert), ngần ngại giao ti
 
 Xu hướng: Thường xuyên lưu trú tại các không gian công cộng như thư viện, quán cà phê làm việc, khuôn viên trường học, muốn làm quen với người mới trong bối cảnh thực tế và gặp khó khăn khi quyết định tiếp cận hoặc xác định sự quan tâm của đối phương.
 
-### ADVANTAGE (Lợi thế cạnh tranh):   
-Cơ chế Photo-first & Anonymous độc đáo (chỉ nhìn thấy ảnh check-in hiện trường, thông tin khuôn mặt và thông tin cá nhân được bảo mật).
+### ADVANTAGE (Lợi thế cạnh tranh)
 
-Tính khan hiếm và cấp bách nhờ Time-to-Live (TTL) của bức ảnh kết hợp ràng buộc không gian dựa trên định vị.
+- Flip kết hợp xác minh vị trí, check-in và khám phá khoảnh khắc ẩn danh tại cùng địa điểm, thay vì tập trung vào hồ sơ cá nhân hoặc phạm vi tìm kiếm rộng.
+- Bối cảnh chung về địa điểm và thời gian tạo cơ hội kết nối tự nhiên, khuyến khích người dùng tương tác khi cả hai cùng có mặt tại một nơi.
 
 ### METRICS (Chỉ số đo lường):   
 

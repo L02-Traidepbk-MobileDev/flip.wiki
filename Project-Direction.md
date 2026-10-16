@@ -63,21 +63,43 @@ Nghiên cứu sẽ làm rõ người dùng đang ưu tiên phương thức nào,
 ---
 
 ## 2.1.6. Proposed Solution Direction
-Flip được định hướng là một ứng dụng di động hỗ trợ kết nối xã hội ẩn danh dựa trên địa điểm thực tế (Anonymous Location-based Social Matching).
 
-Thay vì tập trung chủ yếu vào hồ sơ cá nhân, Flip đề xuất mô hình **Photo-first & Anonymous**, trong đó người dùng bắt đầu khám phá và thể hiện sự quan tâm thông qua hình ảnh khoảnh khắc và dòng trạng thái ngắn được chia sẻ tại cùng một địa điểm.
+Flip được định hướng là ứng dụng di động hỗ trợ kết nối xã hội ẩn danh dựa trên địa điểm thực tế (Anonymous Location-based Social Matching). Thay vì tập trung vào hồ sơ cá nhân, Flip cho phép người dùng khám phá và thể hiện sự quan tâm thông qua hình ảnh khoảnh khắc và nội dung ngắn tại cùng một địa điểm.
 
-Giải pháp được xây dựng trên bốn nguyên tắc cốt lõi:
-- **Same Place, Same Time:** Người dùng phải xác thực check-in tại một địa điểm hợp lệ để khám phá các phiên check-in còn hiệu lực của những người khác tại cùng địa điểm.
-- **Photo-first & Anonymous:** Điểm chạm ban đầu được xây dựng từ hình ảnh khoảnh khắc và nội dung ngắn (Micro-caption), nhằm giảm sự phụ thuộc vào ngoại hình hoặc hồ sơ cá nhân trong quá trình khám phá.
-- **Mutual Interest:** Kênh trò chuyện riêng tư chỉ được mở khi hai người cùng thể hiện sự quan tâm thông qua cơ chế Mutual Match.
-- **Privacy by Design:** Hệ thống không cung cấp tọa độ chính xác, khoảng cách chi tiết hoặc lộ trình di chuyển của người dùng khác trong trải nghiệm khám phá. Phiên check-in được giới hạn thời gian hiệu lực nhằm hạn chế việc duy trì khả năng khám phá vị trí trong thời gian dài.
+---
 
-Bên cạnh giá trị kết nối xã hội, Flip còn xem xét khả năng mang lại giá trị sử dụng cá nhân thông qua tính năng Nhật ký check-in (Check-in History), cho phép người dùng lưu giữ và xem lại các khoảnh khắc đã chia sẻ. Nhóm đặt giả định rằng tính năng này có thể tạo thêm động lực sử dụng ứng dụng ngay cả khi người dùng chưa hình thành kết nối với người khác. Giá trị thực tế của tính năng sẽ được tiếp tục kiểm chứng trong quá trình nghiên cứu.
+### Core User Flow
+Luồng kết nối cốt lõi của Flip gồm 5 bước:
 
-Thông qua mô hình trên, Flip hướng tới việc tạo ra một cầu nối giữa tương tác trực tuyến và kết nối ngoài đời thực, giúp người dùng có thêm phương thức bắt đầu giao tiếp dựa trên bối cảnh chung.
+1. **Check-in:** Xác thực địa điểm qua GPS/Geofence, đăng ảnh khoảnh khắc và Micro-caption.
+2. **Discovery:** Khám phá Card Deck gồm các check-in còn hiệu lực tại cùng địa điểm.
+3. **Like / Pass:** Thể hiện sự quan tâm hoặc bỏ qua khoảnh khắc.
+4. **Mutual Match:** Hình thành Match khi hai người cùng Like.
+5. **Private Chat:** Mở cuộc trò chuyện riêng tư sau khi Match.
 
-Giá trị thực tế của mô hình, mức độ chấp nhận cơ chế ẩn danh và sự sẵn sàng thực hiện thao tác check-in sẽ tiếp tục được đánh giá thông qua nghiên cứu và thử nghiệm.
+> **Quy tắc cốt lõi:** Quy trình tuân theo nguyên tắc "No check-in, No discovery".
+
+---
+
+### Core Design Principles
+Giải pháp được xây dựng trên năm nguyên tắc cốt lõi:
+
+- **Same Place, Same Time:** Chỉ khám phá các phiên check-in còn hiệu lực tại cùng địa điểm. Check-in hợp lệ không bảo đảm người đăng vẫn đang hiện diện.
+- **Photo-first & Anonymous:** Khám phá qua ảnh khoảnh khắc và Micro-caption, hạn chế phụ thuộc vào hồ sơ cá nhân.
+- **Mutual Interest:** Chỉ mở trò chuyện khi hai người cùng Like và hình thành Mutual Match.
+- **Privacy by Design:** Không theo dõi GPS liên tục hoặc hiển thị tọa độ chính xác, khoảng cách chi tiết hay lịch sử di chuyển của người khác.
+- **Safety by Design:** Hỗ trợ Report, Block/Unmatch và kiểm soát nội dung nhằm hạn chế quấy rối, lạm dụng và tương tác không mong muốn.
+
+---
+
+### Extended Feature – Check-in History
+Flip xem xét Check-in History như một tính năng mở rộng, cho phép lưu giữ và xem lại các khoảnh khắc đã check-in.
+
+Tính năng này có thể tạo thêm giá trị sử dụng cá nhân khi chưa có Match, nhưng không bắt buộc trong MVP. Mức độ ưu tiên phát triển sẽ phụ thuộc vào kết quả nghiên cứu.
+
+---
+
+Thông qua mô hình trên, Flip hướng tới việc giúp người dùng bắt đầu kết nối tự nhiên hơn dựa trên bối cảnh chung, đồng thời chú trọng quyền riêng tư và an toàn. Giá trị thực tế của giải pháp sẽ tiếp tục được kiểm chứng.
 
 ---
 
@@ -93,11 +115,20 @@ Giá trị thực tế của mô hình, mức độ chấp nhận cơ chế ẩn
 ---
 
 ## 2.1.8. Project Direction Scope & Research Approach
+
 Trong giai đoạn đầu, Flip tập trung nghiên cứu và thử nghiệm mô hình kết nối xã hội ẩn danh theo địa điểm với nhóm sinh viên Đại học Bách Khoa tại các không gian học tập và sinh hoạt chung như thư viện, quán cà phê và khu tự học.
 
-Quá trình nghiên cứu tập trung vào ba khía cạnh có thể ảnh hưởng trực tiếp đến định hướng phát triển sản phẩm:
-- **Giá trị sử dụng cá nhân (Single-player Value):** Liệu tính năng Nhật ký check-in có tạo đủ động lực để người dùng tiếp tục sử dụng Flip ngay cả khi chưa có Match?
-- **Mật độ người dùng (Critical Mass):** Liệu số lượng phiên check-in tại cùng địa điểm trong khoảng thời gian giới hạn có đủ để duy trì trải nghiệm khám phá và tương tác?
-- **Trải nghiệm kết nối ẩn danh (Anonymous & Moment-first Interaction):** Liệu việc khám phá thông qua hình ảnh khoảnh khắc và nội dung ngắn có tạo cảm giác thoải mái, thu hút sự quan tâm và đáp ứng nhu cầu về sự tin cậy, an toàn của người dùng so với cách tiếp cận dựa trên hồ sơ cá nhân?
+---
 
-Các khía cạnh trên sẽ được đánh giá thông qua nghiên cứu người dùng và các thử nghiệm phù hợp. Kết quả thu thập được sẽ là cơ sở để nhóm xem xét điều chỉnh trải nghiệm check-in, cơ chế khám phá và mức độ thông tin cá nhân cần hiển thị, đồng thời xác định phạm vi MVP phù hợp với nguồn lực phát triển.
+### Project Scope
+Phạm vi MVP tập trung vào luồng kết nối cốt lõi: 
+**Check-in → Discovery → Like/Pass → Mutual Match → Private Chat**, đi kèm các cơ chế bảo vệ quyền riêng tư và an toàn.
+
+Check-in History được xem là tính năng mở rộng, không bắt buộc trong MVP. Việc phát triển sẽ phụ thuộc vào giá trị sử dụng và nguồn lực của nhóm.
+
+---
+
+### Research Approach
+Nhóm định hướng nghiên cứu hành vi, nhu cầu và những rào cản của người dùng khi kết nối với người lạ trong không gian công cộng, đồng thời đánh giá tính phù hợp của mô hình khám phá dựa trên địa điểm và khoảnh khắc.
+
+Bên cạnh giá trị kết nối, **Privacy & Safety** là những yếu tố được chú trọng nhằm bảo đảm sự riêng tư, tin cậy và an toàn khi tương tác.

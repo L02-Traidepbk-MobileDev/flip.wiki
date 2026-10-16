@@ -1,4 +1,4 @@
-# Project Direction - FLIP
+# Project Direction
 
 ## 1. Project Name
 Flip – Anonymous Location-based Social Matching

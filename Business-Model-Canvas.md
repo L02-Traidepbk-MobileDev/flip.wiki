@@ -70,7 +70,7 @@ Chi phí bảo mật, bảo vệ dữ liệu cá nhân, kiểm duyệt nội dun
 Chi phí tổ chức Pilot, in QR/standee, hoạt động cộng đồng và hỗ trợ đối tác địa điểm.
 
 ### REVENUE (Doanh thu dự kiến): 
-Freemium Model: Giới hạn lượt "Flip" hoặc lượt thả Like mỗi ngày; thu phí Subscription để mở khóa lượt xem không giới hạn.
+Freemium Model: Cung cấp trải nghiệm kết nối cơ bản miễn phí, đồng thời nghiên cứu những tiện ích nâng cao có thể thu phí trong tương lai.
 
 B2B Location Advertising: Hợp tác với các quán cà phê/sự kiện để làm điểm "Hotspot" (tài trợ voucher khi user check-in và match thành công tại quán).
 

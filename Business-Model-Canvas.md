@@ -1,44 +1,54 @@
 # Business Model Canvas
 
-<img alt="IDEA" src="https://github.com/user-attachments/assets/b3aa0c2f-641b-4508-95c0-8787866d0ccd" />
+<img alt="IDEA" src="https://github.com/user-attachments/assets/8cbf8372-1ba4-4feb-89d2-300b5e24ea5b" />
 
 ## **1. IDEA (Ý tưởng)**
 ### PROBLEM (Vấn đề):   
 Người trẻ (đặc biệt là nhóm hướng nội) có rào cản tâm lý e ngại, sợ bị từ chối khi muốn bắt chuyện làm quen với một người lạ ở cùng không gian công cộng ngoài đời thực.
 
-Các dating app truyền thống chỉ quét bán kính rộng, thiếu đi tính kết nối thực tế "ngay lúc này, ngay tại đây".
+Các dating app hiện có chưa đáp ứng tốt nhu cầu kết nối tại cùng địa điểm và thời điểm.
 
 ### SOLUTION (Giải pháp):   
 Ứng dụng mobile "Same place / Same time" dựa trên Location Services, cho phép người dùng check-in ẩn danh bằng một bức ảnh chụp khoảnh khắc tại địa điểm đó (tự xóa sau một khoảng thời gian, ví dụ 2 tiếng), kết nối thông qua việc lật thẻ ảnh (Flip) và yêu cầu Mutual Match (cùng Like) để mở khóa phòng Chat.
 
 ### VALUE (Giá trị mang lại):   
-Dỡ bỏ áp lực ngoại hình và hồ sơ cá nhân (profile-free).
+Giảm áp lực khi chủ động tiếp cận và giúp người dùng nhận biết sự quan tâm từ 2 phía trước khi trò chuyện.
 
-Mang lại sự kết nối tự nhiên, tạo cảm giác an toàn và ít áp lực hơn trong giai đoạn bắt đầu kết nối.
+Cho phép khám phá qua một khoảnh khắc thay vì xem hồ sơ cá nhân đầy đủ ngay từ đầu.
 
 ## **2. SELL (Bán hàng & Người dùng)**
-### ADVANTAGE (Lợi thế cạnh tranh):   
-Cơ chế Photo-first & Anonymous độc đáo (chỉ nhìn thấy ảnh check-in hiện trường, thông tin khuôn mặt và thông tin cá nhân được bảo mật).
-
-Tính khan hiếm và cấp bách nhờ Time-to-Live (TTL) của bức ảnh kết hợp ràng buộc không gian dựa trên định vị.
 
 ### CUSTOMER/USER (Khách hàng/Người dùng):   
 Độ tuổi: 18 - 35 (Sinh viên, người đi làm).
 
 Tính cách: Hướng nội đến trung tính (ambivert), ngần ngại giao tiếp lạnh (cold approach).
 
-Hành vi: Thường xuyên lưu trú tại các không gian công cộng như thư viện, quán cà phê làm việc, khuôn viên trường học.
+Xu hướng: Thường xuyên lưu trú tại các không gian công cộng như thư viện, quán cà phê làm việc, khuôn viên trường học, muốn làm quen với người mới trong bối cảnh thực tế và gặp khó khăn khi quyết định tiếp cận hoặc xác định sự quan tâm của đối phương.
+
+### ADVANTAGE (Lợi thế cạnh tranh):   
+Cơ chế Photo-first & Anonymous độc đáo (chỉ nhìn thấy ảnh check-in hiện trường, thông tin khuôn mặt và thông tin cá nhân được bảo mật).
+
+Tính khan hiếm và cấp bách nhờ Time-to-Live (TTL) của bức ảnh kết hợp ràng buộc không gian dựa trên định vị.
 
 ### METRICS (Chỉ số đo lường):   
-Số lượng ảnh check-in ẩn danh được tạo ra tại mỗi địa điểm / ngày (Đo lường nguồn cung).
 
-Số lượng người sử dụng Flip tại cùng một địa điểm.
+* Primary Metrics – Critical Mass:
 
-Tỉ lệ lượt "Flip" (lật xem ảnh) và thả Like.
+Tỷ lệ card deck trống.
 
-Tỉ lệ Mutual Match thành công và số lượng tin nhắn trao đổi sau khi mở Chat.
+Số lượt check-in hợp lệ theo địa điểm và khung thời gian 2 giờ.
 
-Số lượng Active Users (DAU/MAU) và User Retention trong kỳ Pilot.
+* Secondary Metrics – Engagement:
+
+Tỷ lệ xem card dẫn đến Like.
+
+Tỷ lệ Mutual Match.
+
+Tỷ lệ Match có ít nhất một tin nhắn được gửi.
+
+Tỷ lệ quay lại sau thông báo và User Retention
+
+Số lượng Active Users và User Retention trong kỳ Pilot.
 
 ## **3. BUSINESS MODEL (Mô hình kinh doanh)**   
 ### CHANNELS (Kênh tiếp cận):   

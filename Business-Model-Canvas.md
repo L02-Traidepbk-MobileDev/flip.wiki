@@ -9,7 +9,7 @@ Người trẻ (đặc biệt là nhóm hướng nội) có rào cản tâm lý 
 Các dating app hiện có chưa đáp ứng tốt nhu cầu kết nối tại cùng địa điểm và thời điểm.
 
 ### SOLUTION (Giải pháp):   
-Ứng dụng mobile "Same place / Same time" dựa trên Location Services, cho phép người dùng check-in ẩn danh bằng một bức ảnh chụp khoảnh khắc tại địa điểm đó (tự xóa sau một khoảng thời gian(TTL) 2 tiếng), kết nối thông qua việc lật thẻ ảnh (Flip) và yêu cầu Mutual Match (cùng Like) để mở khóa phòng Chat.
+Ứng dụng mobile "Same place / Same time" dựa trên Location Services, cho phép người dùng check-in ẩn danh bằng một bức ảnh chụp khoảnh khắc tại địa điểm đó (hiển thị trong vòng 2 tiếng), kết nối thông qua việc lật thẻ ảnh (Flip) và yêu cầu Mutual Match (cùng Like) để mở khóa phòng Chat.
 
 ### VALUE (Giá trị mang lại):   
 Giảm áp lực khi chủ động tiếp cận và giúp người dùng nhận biết sự quan tâm từ 2 phía trước khi trò chuyện.

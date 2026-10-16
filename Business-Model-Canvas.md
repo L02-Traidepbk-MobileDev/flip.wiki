@@ -37,11 +37,10 @@ Xu hướng: Thường xuyên lưu trú tại các không gian công cộng như
 ### METRICS (Chỉ số đo lường):   
 
 * Primary Metrics – Critical Mass:
-Số card khả dụng trung bình khi check-in hợp lệ.
 
-Tỷ lệ card deck trống.
-
-Số lượt check-in hợp lệ theo địa điểm và khung thời gian 2 giờ.
+- Số Card khả dụng trung bình trên mỗi phiên Discovery
+- Tỷ lệ Discovery Deck trống (Empty Deck Rate)
+- Số lượt check-in hợp lệ theo địa điểm và khung thời gian
 
 * Secondary Metrics – Engagement:
 

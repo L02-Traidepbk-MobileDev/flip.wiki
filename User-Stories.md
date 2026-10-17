@@ -1,4 +1,17 @@
-### User story 1: **Là một** người dùng quay lại ứng dụng, **tôi muốn** truy cập tài khoản nhanh chóng, **để có thể** tiếp tục hoạt động trước đó.
+### User story 1: **Là một** người đang ở tại một địa điểm, **tôi muốn** chụp lại khoảnh khắc, **để có thể** chia sẻ với những người xung quanh.
+
+
+| Nhóm | Tiêu chí | Kết quả chấp nhận |
+| --- | --- | --- |
+| Chưa đăng | Đã chụp ảnh check-in nhưng chưa bấm Đăng | Chưa lấy vị trí. Ảnh chưa được chia sẻ và chưa được lưu |
+| Lấy vị trí | Đã có ảnh và bấm Đăng | Lúc đó mới lấy vị trí hiện tại, rồi gắn ảnh với vị trí vừa lấy |
+| Chia sẻ | Đăng thành công | Những người có khoảnh khắc gắn cùng vị trí đó xem được ảnh |
+| Không lấy được vị trí | Bấm Đăng nhưng không lấy được vị trí hiện tại | Ảnh không được đăng. Không ai thấy, và ảnh không được lưu |
+| Thiếu ảnh | Không có ảnh | Không lấy vị trí và không đăng được |
+| Hủy | Người dừng trước khi đăng | Không lấy vị trí. Không ai thấy ảnh, và ảnh không được lưu |
+
+
+### User story 2: **Là một** người dùng quay lại ứng dụng, **tôi muốn** truy cập tài khoản nhanh chóng, **để có thể** tiếp tục hoạt động trước đó.
 
 
 | Nhóm         | Tiêu chí                                                       | Kết quả chấp nhận                                                 |
@@ -7,20 +20,6 @@
 | Mở lại       | Người đã đăng ký và đã dùng ứng dụng, đóng ứng dụng rồi mở lại | Vào thẳng tài khoản của mình, không phải đăng nhập lại            |
 | Chưa đăng ký | Người chưa từng đăng ký mở ứng dụng                            | Không vào được hoạt động của tài khoản nào, và phải đăng ký trước |
 | Tải lại      | Người đã xóa ứng dụng rồi cài lại, và muốn vào tài khoản cũ    | Phải đăng nhập lại mới vào được tài khoản đó                      |
-
-
-### User story 2: **Là một** người đang ở tại một địa điểm, **tôi muốn** chụp lại khoảnh khắc, **để có thể** chia sẻ với những người xung quanh và giữ lại làm kỷ niệm.
-
-
-| Nhóm | Tiêu chí | Kết quả chấp nhận |
-| --- | --- | --- |
-| Chưa đăng | Đã chụp ảnh check-in nhưng chưa bấm Đăng | Chưa lấy vị trí. Ảnh chưa được chia sẻ và chưa được lưu |
-| Lấy vị trí | Đã có ảnh và bấm Đăng | Lúc đó mới lấy vị trí hiện tại, rồi gắn ảnh với vị trí vừa lấy |
-| Chia sẻ | Đăng thành công | Những người có khoảnh khắc gắn cùng vị trí đó xem được ảnh |
-| Lưu lại | Đăng thành công | Ảnh nằm trong danh sách kỷ niệm của người đã chụp, kèm vị trí lúc đăng |
-| Không lấy được vị trí | Bấm Đăng nhưng không lấy được vị trí hiện tại | Ảnh không được đăng. Không ai thấy, và ảnh không được lưu |
-| Thiếu ảnh | Không có ảnh | Không lấy vị trí và không đăng được |
-| Hủy | Người dừng trước khi đăng | Không lấy vị trí. Không ai thấy ảnh, và ảnh không được lưu |
 
 
 ### User story 3: **Là một** người đang chia sẻ khoảnh khắc, **tôi muốn** gắn một caption về mood của mình, **để có thể** chia sẽ với người khác.
@@ -33,7 +32,7 @@
 | Quá dài          | Câu dài hơn 50 ký tự             | Chặn người dùng nhập kí tự số 51            |
 
 
-### User story 4: **Là một** người đã check-in xong, **tôi muốn** xem lần lượt khoảnh khắc của những người xung quanh, **để có thể** khám phá và chọn người mình muốn làm quen.
+### User story 4: **Là một** người đã chụp ảnh check-in xong, **tôi muốn** xem lần lượt khoảnh khắc của những người xung quanh, **để có thể** khám phá và chọn người mình muốn làm quen.
 
 
 | Nhóm                  | Tiêu chí                                                   | Kết quả chấp nhận                                                  |
@@ -42,6 +41,8 @@
 | Của mình              | Khoảnh khắc do chính người xem đăng                        | Không nằm trong danh sách đang xem                                 |
 | Hết hạn hoặc khác chỗ | Khoảnh khắc hết hạn, hoặc thuộc địa điểm khác              | Không xuất hiện                                                    |
 | Chưa có ai            | Không còn khoảnh khắc nào thỏa điều kiện                   | Người xem thấy là chưa có ai để khám phá, không thấy thông báo lỗi |
+| Chưa check-in         | Người xem chưa có check-in hợp lệ                          | Không mở được khoảnh khắc của người xung quanh                     |
+| Check-in hết hiệu lực | Check-in của người xem đã hết hiệu lực                     | Không mở được khoảnh khắc của người xung quanh                     |
 
 
 ### User story 5: **Là một** người muốn đăng ảnh khoảnh khắc, **tôi muốn** người xem chỉ biết tôi đang ở cùng địa điểm, **để có thể** đăng mà không bị lộ chỗ đang ngồi quá chính xác, phòng khi có người muốn làm phiền hoặc tìm đến mình.
@@ -113,7 +114,7 @@
 | Ba lần  | Tài khoản đủ 3 ảnh bị ẩn               | Tài khoản không còn check-in và không còn khoảnh khắc để người khác xem, cho đến hết pilot, không tự mở lại |
 
 
-### User story 12: **Là một** người đã rời ứng dụng sau khi check-in, **tôi muốn** được báo khi có người quan tâm tới mình, khi cả hai cùng muốn nói chuyện, hoặc khi có tin nhắn mới, **để có thể** phản hồi kịp lúc mình không đang mở ứng dụng.
+### User story 12: **Là một** người đã rời ứng dụng sau khi chụp ảnh check-in, **tôi muốn** được báo khi có người quan tâm tới mình, khi cả hai cùng muốn nói chuyện, hoặc khi có tin nhắn mới, **để có thể** phản hồi kịp lúc mình không đang mở ứng dụng.
 
 
 | Nhóm                  | Tiêu chí                                                        | Kết quả chấp nhận                                           |
@@ -124,8 +125,7 @@
 | Bị bỏ qua             | Người khác chỉ Pass khoảnh khắc của mình                        | Mình không nhận được lời báo từ chối                        |
 | Chưa làm hạng mục này | Phiên bản chưa có thông báo đẩy                                 | Like, Match và tin nhắn vẫn còn khi mình tự mở lại ứng dụng |
 
-
-### User story 13: **Là một** người đã từng check-in, **tôi muốn** xem lại những khoảnh khắc của chính mình, **để có thể** nhớ lại nơi mình đã ở và mood của mình lúc đó.
+### Check-in History (Out of MVP): **Là một** người đã từng check-in, **tôi muốn** xem lại những khoảnh khắc của chính mình, **để có thể** nhớ lại nơi mình đã ở và mood của mình lúc đó.
 
 
 | Nhóm                      | Tiêu chí                          | Kết quả chấp nhận                                            |

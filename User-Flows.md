@@ -1,7 +1,7 @@
 ### 1. Luồng toàn hệ thống
 
 <p align="center">
-<img width="600" alt="hethong" src="https://github.com/user-attachments/assets/dbb60c83-4b0f-417d-837b-ca66aa832b8c" />
+<img width="600" alt="hethong" src="https://github.com/user-attachments/assets/b1f8d401-2ac1-4235-bcd2-e7eace916642" />
 </p>
 
 <br>

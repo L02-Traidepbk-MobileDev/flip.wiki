@@ -1,6 +1,4 @@
-## 2.3. Critical Assumptions
-
-### 2.3.1. Overview
+### 1. Overview
 Mô hình kết nối xã hội dựa trên địa điểm của Flip phụ thuộc vào một số giả định về nhu cầu, hành vi và mức độ chấp nhận của người dùng. Những giả định này cần được kiểm chứng trước khi nhóm quyết định phạm vi và định hướng phát triển sản phẩm.
 
 Nhóm xác định ba giả định quan trọng:
@@ -12,7 +10,7 @@ Các giả định được đánh giá theo **Impact**, **Uncertainty** và **D
 
 ---
 
-### 2.3.2. Identified Critical Assumptions
+### 2. Identified Critical Assumptions
 
 #### A1 – Single-player Value: Giá trị cá nhân của Check-in History
 - **Assumption:** Người dùng có thể nhận được giá trị từ việc lưu giữ và xem lại những khoảnh khắc cá nhân thông qua Check-in History, ngay cả khi không hình thành kết nối với người khác.
@@ -48,7 +46,7 @@ Bên cạnh khả năng tạo kết nối, nhóm cần xem xét liệu trải ng
 
 ---
 
-### 2.3.3. Critical Assumption Prioritization
+### 3. Critical Assumption Prioritization
 
 Nhóm đánh giá ba giả định theo mức độ ảnh hưởng đến giá trị sản phẩm, tính chưa chắc chắn và khả năng thay đổi quyết định phát triển.
 
@@ -65,7 +63,7 @@ Nhóm đánh giá ba giả định theo mức độ ảnh hưởng đến giá t
 
 ---
 
-### 2.3.4. Selected Critical Assumption for Further Investigation
+### 4. Selected Critical Assumption for Further Investigation
 
 #### Selected Assumption: A2 – Critical Mass & Discovery Availability
 Nhóm lựa chọn **A2 – Critical Mass** để kiểm chứng trước vì đây là điều kiện quan trọng để mô hình Discovery của Flip có thể tạo ra giá trị thực tế.

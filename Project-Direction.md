@@ -2,7 +2,7 @@
 Flip – Anonymous Location-based Social Matching
 
 ## 2. Project Slogan
-> No check-in, No discovery.
+No check-in, No discovery
 
 ---
 
@@ -13,7 +13,7 @@ Tại các không gian học tập và sinh hoạt công cộng như thư viện
 
 Bên cạnh đó, các nền tảng mạng xã hội và ứng dụng hẹn hò hiện có cung cấp nhiều phương thức kết nối thông qua hồ sơ cá nhân, sở thích hoặc vị trí địa lý. Tuy nhiên, nhóm đặt ra câu hỏi liệu những phương thức này đã đáp ứng phù hợp nhu cầu bắt đầu tương tác giữa những người đang cùng hiện diện tại một địa điểm cụ thể hay chưa.
 
-Bên cạnh rào cản giao tiếp, việc kết nối với người chưa quen còn đặt ra những băn khoăn về mức độ tin cậy và an toàn. Mặc dù hình thức tương tác ẩn danh có thể giúp giảm áp lực về ngoại hình và hồ sơ cá nhân, việc thiếu thông tin về đối phương cũng có thể khiến người dùng e ngại khi thể hiện sự quan tâm hoặc bắt đầu trò chuyện. Vì vậy, một giải pháp kết nối phù hợp cần cân nhắc đồng thời khả năng tạo sự thoải mái trong tương tác và cảm giác an toàn của người sử dụng.
+Bên cạnh rào cản giao tiếp, việc kết nối với người chưa quen còn đặt ra những băn khoăn về mức độ tin cậy và an toàn. Hình thức tương tác ẩn danh được kỳ vọng có thể giảm áp lực khi bắt đầu kết nối. Tuy nhiên, việc hạn chế thông tin cá nhân cũng có thể làm gia tăng lo ngại về mức độ tin cậy và an toàn. Vì vậy, nhóm cần kiểm chứng liệu mô hình ẩn danh có thực sự phù hợp với nhu cầu và kỳ vọng của người dùng hay không.
 
 Từ bối cảnh trên, Flip tập trung nghiên cứu vấn đề: **Làm thế nào để những người đang ở cùng một không gian vật lý có thể thể hiện sự quan tâm và bắt đầu kết nối một cách tự nhiên, ít áp lực giao tiếp trực diện, đồng thời bảo vệ quyền riêng tư?**
 
@@ -22,9 +22,9 @@ Mức độ phổ biến của vấn đề và nhu cầu đối với một gi�
 ---
 
 ## 4. Target Users
-Flip hướng đến sinh viên và người trẻ có nhu cầu mở rộng kết nối xã hội, đặc biệt là những cá nhân gặp khó khăn hoặc cảm thấy không thoải mái khi chủ động bắt chuyện với người chưa quen trong môi trường thực tế.
+Flip hướng đến người trưởng thành từ 18–35 tuổi có nhu cầu mở rộng kết nối xã hội, đặc biệt là những người cảm thấy không thoải mái khi chủ động bắt chuyện với người chưa quen trong môi trường thực tế.
 
-Trong giai đoạn thử nghiệm ban đầu (Pilot Phase), dự án tập trung vào sinh viên **Trường Đại học Bách Khoa – ĐHQG-HCM**, đặc biệt là những người thường xuyên dành thời gian tại các địa điểm như:
+Trong giai đoạn thử nghiệm ban đầu (Pilot Phase), dự án tập trung vào sinh viên **Trường Đại học Bách khoa – ĐHQG-HCM**. Nhóm ưu tiên những người thường xuyên học tập, làm việc hoặc sinh hoạt tại các không gian chung như:
 - Thư viện và các khu vực tự học trong trường.
 - Các quán cà phê học tập trong và lân cận khuôn viên.
 - Các không gian sinh hoạt chung phù hợp với hoạt động kết nối xã hội.
@@ -54,7 +54,7 @@ Trong bối cảnh hiện tại, nhóm xác định một số phương thức m
 | **Nền tảng trực tuyến** | Tìm kiếm và giao tiếp với người mới qua mạng xã hội, nhóm cộng đồng hoặc ứng dụng hẹn hò. |
 | **Không chủ động kết nối** | Lựa chọn không tương tác khi thiếu nhu cầu, cảm thấy không thoải mái hoặc chưa có lý do phù hợp để bắt chuyện. |
 
-Các phương thức trên được xác định dựa trên phân tích ban đầu của nhóm và cần được kiểm chứng bằng khảo sát, phỏng vấn hoặc quan sát thực tế.
+Các phương thức trên được xác định dựa trên phân tích ban đầu của nhóm và cần được kiểm chứng bằng khảo sát thực tế.
 
 Nghiên cứu sẽ làm rõ người dùng đang ưu tiên phương thức nào, những khó khăn họ thực sự gặp phải và liệu còn tồn tại nhu cầu chưa được các giải pháp hiện tại đáp ứng hay không.
 
@@ -69,11 +69,13 @@ Flip được định hướng là ứng dụng di động hỗ trợ kết nố
 ### Core User Flow
 Luồng kết nối cốt lõi của Flip gồm 5 bước:
 
-1. **Check-in:** Xác thực địa điểm qua GPS/Geofence, đăng ảnh khoảnh khắc và Micro-caption.
-2. **Discovery:** Khám phá Card Deck gồm các check-in còn hiệu lực tại cùng địa điểm.
-3. **Like / Pass:** Thể hiện sự quan tâm hoặc bỏ qua khoảnh khắc.
-4. **Mutual Match:** Hình thành Match khi hai người cùng Like.
-5. **Private Chat:** Mở cuộc trò chuyện riêng tư sau khi Match.
+1. **Authentication**: Đăng ký hoặc đăng nhập
+2. ""Location Verification**: Xác minh vị trí tại địa điểm check-in
+3. **Check-in & Post Moment:** Xác thực địa điểm qua GPS/Geofence, đăng ảnh khoảnh khắc và Micro-caption.
+4. **Anonymous Discovery:** Khám phá Card Deck gồm các check-in còn hiệu lực tại cùng địa điểm.
+5. **Like / Pass:** Thể hiện sự quan tâm hoặc bỏ qua khoảnh khắc.
+6. **Mutual Match:** Hình thành Match khi hai người cùng Like.
+7. **Private Chat:** Mở cuộc trò chuyện riêng tư sau khi Match.
 
 > **Quy tắc cốt lõi:** Quy trình tuân theo nguyên tắc "No check-in, No discovery".
 

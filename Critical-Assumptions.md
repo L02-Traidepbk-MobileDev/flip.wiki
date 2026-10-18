@@ -47,7 +47,7 @@ Nhóm đánh giá ba giả định theo mức độ ảnh hưởng đến giá t
 #### Prioritization Rationale
 - **A1 – P3:** Check-in History có thể mang lại giá trị bổ sung nhưng không quyết định khả năng hoạt động của Core MVP.
 - **A2 – P1:** Nếu thiếu Card khả dụng, người dùng không thể tiếp cận giá trị kết nối cốt lõi, bất kể các tính năng Matching và Chat được triển khai tốt.
-- **A3 – P2:** Moment-first ảnh hưởng trực tiếp đến trải nghiệm và định hướng khác biệt, nhưng có thể được điều chỉnh ở cấp độ giao diện và nội dung khám phá.
+- **A3 – P2:** Moment-first ảnh hưởng trực tiếp đến giá trị trải nghiệm và điểm khác biệt của Flip. Nếu giả định không được hỗ trợ, nhóm có thể cần điều chỉnh nội dung Card Deck, bổ sung thông tin phù hợp hoặc xem xét lại cách tiếp cận Photo-first.
 
 ---
 

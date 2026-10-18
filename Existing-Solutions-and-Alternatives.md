@@ -1,17 +1,16 @@
-### 1. Research Scope & Approach
+## 1. Research Scope & Approach
 Nghiên cứu nhằm tìm hiểu những giải pháp người dùng đang sử dụng để khám phá và kết nối với người chưa quen, từ đó xác định những nhu cầu đã được đáp ứng và cơ hội phát triển cho Flip.
 
 Dựa trên Market Research và User Research tại mục 2.5, nhóm phân tích hai nhóm giải pháp:
 - **Existing Applications:** Tinder, Bumble, Happn, Litmatch và Locket Widget.
-- **Current User Alternatives:** Bắt chuyện trực tiếp, Facebook/Instagram, nhờ bạn bè và Group/Confession.
+- **Current User Alternatives:** Giao tiếp trực tiếp, Facebook/Instagram, kết nối thông qua bạn bè và các nhóm cộng đồng
 
-Phần này tập trung so sánh các giải pháp, đánh giá điểm mạnh, hạn chế và rút ra bài học cho định hướng sản phẩm.
+Việc phân tích dựa trên cơ chế hoạt động và thông tin sản phẩm công khai, kết hợp với những phương thức kết nối được ghi nhận trong khảo sát người dùng. Nhóm tập trung đánh giá điểm mạnh, hạn chế trong bối cảnh sử dụng của Flip và những bài học có thể áp dụng vào định hướng sản phẩm.
 
----
+## 2. Existing Applications Comparison
 
-### 2. Existing Applications Comparison
+### Comparative Analysis
 
-#### Comparative Analysis
 | Criteria | Tinder | Bumble | Happn | Litmatch | Locket | Flip (Proposed) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Primary Purpose** | Dating | Dating | Location-based Dating | Social Discovery | Moment Sharing | Location-based Social Matching |
@@ -22,7 +21,8 @@ Phần này tập trung so sánh các giải pháp, đánh giá điểm mạnh, 
 
 *Bảng thể hiện cơ chế chính của từng sản phẩm; Flip là mô hình đề xuất.*
 
-#### Strengths, Limitations & Lessons Learned
+### Strengths, Limitations & Lessons Learned
+
 | Solution | What Works Well | Limitations in Flip's Context | Lesson for Flip |
 | :--- | :--- | :--- | :--- |
 | **Tinder** | Discovery, Swipe và Match rõ ràng | Chủ yếu khám phá qua hồ sơ và khu vực | Giữ luồng kết nối đơn giản, tạo khác biệt ở bối cảnh khám phá |
@@ -31,16 +31,19 @@ Phần này tập trung so sánh các giải pháp, đánh giá điểm mạnh, 
 | **Litmatch** | Kết nối qua nội dung, sở thích và avatar | Không gắn Discovery với cùng địa điểm thực tế | Khai thác điểm chung thay vì chỉ dựa vào ảnh chân dung |
 | **Locket** | Chia sẻ và lưu giữ khoảnh khắc đơn giản | Tập trung vào bạn bè, không khám phá người lạ | Học hỏi trải nghiệm chia sẻ ảnh; nghiên cứu History như tính năng bổ sung |
 
-#### Needs Already Addressed
-Các giải pháp hiện tại đã đáp ứng nhiều nhu cầu như khám phá người mới, xác định sự quan tâm hai chiều, trò chuyện và chia sẻ khoảnh khắc.
+### Needs Already Addressed
 
-Vì vậy, Like/Pass, Matching và Moment Sharing không phải những chức năng hoàn toàn mới. Flip cần tạo giá trị từ cách kết hợp các cơ chế này trong một bối cảnh sử dụng cụ thể.
+Các ứng dụng hiện có đã đáp ứng nhiều nhu cầu cơ bản như khám phá người mới, tìm hiểu đối phương, thể hiện sự quan tâm, trò chuyện và chia sẻ khoảnh khắc. 
+
+Những cơ chế như Swipe, Mutual Matching hay Moment Sharing không phải chức năng hoàn toàn mới. Một số ứng dụng cũng đã khai thác bối cảnh vị trí hoặc sử dụng nội dung làm điểm khởi đầu tương tác.
+
+Vì vậy, Flip không hướng đến việc tạo ra từng tính năng riêng biệt chưa từng xuất hiện, mà đề xuất kết hợp những cơ chế hiện có trong một bối cảnh sử dụng cụ thể: khám phá khoảnh khắc ẩn danh của những người đang hoặc vừa check-in tại cùng địa điểm trong khoảng thời gian giới hạn.
 
 ---
 
-### 3. Current User Alternatives
+## 3. Current User Alternatives
 
-Kết quả User Research tại mục 2.5.1 cho thấy người tham gia đã sử dụng những phương án như bắt chuyện trực tiếp, Facebook/Instagram, nhờ bạn bè hoặc Group/Confession để kết nối với người khác.
+Bên cạnh các ứng dụng chuyên biệt, kết quả User and Market Research cho thấy người tham gia còn sử dụng những phương thức khác để mở rộng kết nối xã hội.
 
 | Alternative | Strengths | Limitations |
 | :--- | :--- | :--- |
@@ -49,7 +52,8 @@ Kết quả User Research tại mục 2.5.1 cho thấy người tham gia đã s�
 | **Friends / Mutual Acquaintances** | Có sự giới thiệu và tin cậy ban đầu | Phụ thuộc vào người quen chung |
 | **Groups / Confession** | Kết nối qua cộng đồng | Phụ thuộc vào việc bài đăng được nhìn thấy và phản hồi |
 
-#### Lessons from User Research
+### Lessons from User Research
+
 Mặc dù đã có nhiều phương án kết nối, khảo sát vẫn ghi nhận những rào cản như thiếu chủ đề mở đầu, lo ngại làm phiền và không biết đối phương có muốn tương tác hay không.
 
 Điều này gợi ý Flip nên hỗ trợ kết nối ít áp lực, nhưng phải giữ thao tác đơn giản. Đồng thời, những lo ngại về quấy rối, quyền riêng tư và tài khoản giả cho thấy **Privacy & Safety** cần được chú trọng ngay từ thiết kế.
@@ -58,30 +62,30 @@ Tuy nhiên, không phải người dùng nào cũng thường xuyên có nhu c�
 
 ---
 
-### 4. Market Gaps & Opportunities
+## 4. Market Gaps & Opportunities
 
 Từ việc so sánh các ứng dụng và phương án thay thế hiện có, nhóm xác định ba khoảng trống tiềm năng:
 
-#### Gap 1 – Discovery tại cùng địa điểm
+### Gap 1 – Discovery tại cùng địa điểm
 - **Comparison Findings:** Tinder và Bumble khám phá theo khu vực, trong khi Happn dựa trên những lần người dùng đi ngang qua nhau. Những giải pháp này không lấy check-in tại cùng địa điểm cụ thể làm điều kiện Discovery chính.
 - **Opportunity:** Flip tập trung khám phá những phiên check-in hợp lệ tại cùng địa điểm.
 - **Risk:** Phạm vi khám phá hẹp có thể khiến Card Deck thiếu nội dung, cần kiểm chứng **A2 – Critical Mass**.
 
-#### Gap 2 – Rào cản bắt đầu tương tác
+### Gap 2 – Rào cản bắt đầu tương tác
 - **Comparison Findings:** Giao tiếp trực tiếp đòi hỏi sự chủ động; Dating App đã hỗ trợ Matching và trò chuyện nhưng chủ yếu khám phá qua hồ sơ. Khảo sát cũng ghi nhận khó khăn khi bắt đầu giao tiếp.
 - **Opportunity:** Flip sử dụng Moment-first và Mutual Matching để hỗ trợ thể hiện sự quan tâm trước khi trò chuyện.
 - **Risk:** Nội dung khoảnh khắc có thể chưa đủ tạo hứng thú hoặc tin cậy, cần kiểm chứng **A3 – Moment-first Interaction**.
 
-#### Gap 3 – Moment Sharing gắn với địa điểm
+### Gap 3 – Moment Sharing gắn với địa điểm
 - **Comparison Findings:** Locket tập trung chia sẻ khoảnh khắc với bạn bè, còn Litmatch hỗ trợ kết nối trực tuyến. Các giải pháp này không lấy khoảnh khắc check-in tại cùng địa điểm làm cơ chế khám phá người lạ cốt lõi.
 - **Opportunity:** Flip kết hợp nội dung khoảnh khắc với bối cảnh địa điểm để hỗ trợ kết nối.
 - **Risk:** Người dùng có thể không sẵn sàng chia sẻ ảnh hoặc không thấy đủ giá trị từ trải nghiệm Moment-first.
 
-*Lưu ý: Các khoảng trống trên được xác định trong phạm vi những giải pháp đã so sánh, chưa phải nhu cầu thị trường được xác nhận.*
+Các khoảng trống trên chỉ được xác định trong phạm vi những giải pháp đã so sánh, chưa phải bằng chứng xác nhận nhu cầu thị trường hoặc lợi thế cạnh tranh thực tế của Flip.
 
 ---
 
-### 5. Strategic Insights & Product Implications
+## 5. Strategic Insights & Product Implications
 
 | Lesson Learned | Product Implication |
 | :--- | :--- |
@@ -92,21 +96,28 @@ Từ việc so sánh các ứng dụng và phương án thay thế hiện có, n
 | **Chia sẻ khoảnh khắc có thể tạo giá trị cá nhân** | Nghiên cứu Check-in History như tính năng mở rộng |
 | **Các phương án hiện tại có lợi thế thuận tiện** | Giảm thao tác và xác định rõ giá trị khiến người dùng muốn sử dụng Flip |
 
-#### Proposed Differentiation
+### Proposed Differentiation
+
 Điểm khác biệt dự kiến của Flip nằm ở cách kết hợp các cơ chế kết nối hiện có trong bối cảnh check-in tại cùng địa điểm, thay vì từng tính năng riêng lẻ.
 
 $$\text{Same Place Check-in} + \text{Anonymous Moment-first} + \text{Mutual Match}$$
 
-*Giá trị thực tế của hướng tiếp cận này vẫn cần được kiểm chứng.*
+Mô hình này hướng đến việc giúp người dùng khám phá và thể hiện sự quan tâm thông qua khoảnh khắc tại cùng địa điểm, trước khi bắt đầu trò chuyện riêng tư.
+
+*Giá trị và mức độ chấp nhận thực tế của hướng tiếp cận này vẫn cần được kiểm chứng.*
 
 ---
 
-### 6. Research Limitations & Conclusion
+## 6. Research Limitations & Conclusion
 
-#### Research Limitations
+### Research Limitations
+
 Phân tích chủ yếu dựa trên đặc điểm các ứng dụng hiện có và khảo sát 42 phản hồi. Mẫu khảo sát còn hạn chế về tính đại diện, phần lớn người tham gia chưa có trải nghiệm với Dating/Social Discovery App và nhóm chưa trực tiếp đánh giá hành vi sử dụng Flip.
 
-#### Research Conclusion
+Vì vậy, những cơ hội và điểm khác biệt được nhận diện trong nghiên cứu này cần được xem là cơ sở để tiếp tục đánh giá, không phải kết luận rằng Flip đã có lợi thế cạnh tranh hoặc đáp ứng tốt hơn các giải pháp hiện có.
+
+### Research Conclusion
+
 Các giải pháp hiện tại đã đáp ứng được một số nhu cầu kết nối, nhưng kết quả User Research cho thấy người dùng vẫn gặp những rào cản khi bắt đầu tương tác và quan tâm đến an toàn, tin cậy.
 
 Từ việc so sánh các giải pháp, nhóm nhận diện cơ hội phát triển Flip theo hướng hỗ trợ kết nối ít áp lực dựa trên bối cảnh địa điểm.

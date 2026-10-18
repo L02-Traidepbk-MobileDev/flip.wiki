@@ -1,16 +1,4 @@
-### 1. Overview
-Mô hình kết nối xã hội dựa trên địa điểm của Flip phụ thuộc vào một số giả định về nhu cầu, hành vi và mức độ chấp nhận của người dùng. Những giả định này cần được kiểm chứng trước khi nhóm quyết định phạm vi và định hướng phát triển sản phẩm.
-
-Nhóm xác định ba giả định quan trọng:
-- **A1 – Single-player Value:** Check-in History có thể mang lại giá trị cá nhân ngay cả khi người dùng chưa có Match.
-- **A2 – Critical Mass:** Số lượng check-in hợp lệ tại cùng địa điểm có thể duy trì đủ nội dung cho trải nghiệm Discovery.
-- **A3 – Moment-first Interaction:** Nội dung khoảnh khắc và Micro-caption có thể tạo đủ sự quan tâm để người dùng quyết định Like mà không cần hồ sơ cá nhân đầy đủ.
-
-Các giả định được đánh giá theo **Impact**, **Uncertainty** và **Decision Relevance** để xác định vấn đề cần nghiên cứu trước.
-
----
-
-### 2. Identified Critical Assumptions
+### 1. Identified Critical Assumptions
 
 #### A1 – Single-player Value: Giá trị cá nhân của Check-in History
 - **Assumption:** Người dùng có thể nhận được giá trị từ việc lưu giữ và xem lại những khoảnh khắc cá nhân thông qua Check-in History, ngay cả khi không hình thành kết nối với người khác.

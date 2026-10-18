@@ -1,95 +1,121 @@
-# Riskiest Assumption Validation – Flip
-
 ## 1. Giả định rủi ro nhất (Riskiest Assumption)
 
-**A2 – Critical Mass:** Trong cùng một địa điểm và khung thời gian check-in (ví dụ: 2 giờ), sẽ có đủ người dùng Flip hoạt động để mỗi người có thể khám phá một số lượng card phù hợp, thay vì thường xuyên gặp card deck trống.
+**A2 – Critical Mass:** Tại các địa điểm thử nghiệm, số lượng check-in hợp lệ trong khoảng thời gian giới hạn có thể duy trì trung bình ít nhất 3 Available Cards mỗi Discovery Session, đồng thời hạn chế tình trạng Card Deck trống.
 
-Giả định này tập trung vào **sự sẵn có của card (Critical Mass)**. Like, Mutual Match và Chat là các chỉ số tương tác, dùng để đánh giá mức độ hấp dẫn của sản phẩm sau khi đã có đủ card.
+Ngưỡng 3 Card/Session là tiêu chí tham chiếu ban đầu do nhóm đề xuất, chưa phải tiêu chuẩn đã được kiểm chứng.
 
-## 2. Tầm quan trọng của giả định
+Giả định tập trung vào khả năng duy trì nội dung khám phá tại cùng địa điểm. Các tương tác Like, Mutual Match và Chat được xem là chỉ số bổ sung, không trực tiếp xác nhận A2.
 
-Flip phụ thuộc vào việc có đủ người dùng check-in tại cùng địa điểm và trong cùng khoảng thời gian. Nếu người dùng thường xuyên mở card deck nhưng không có hồ sơ để xem, họ có thể mất hứng thú và không quay lại. Vì vậy, cần xác minh Critical Mass trước khi mở rộng Pilot hoặc đánh giá mức độ tương tác sâu hơn.
+## 2. Tầm quan trọng của giả định 
+
+Flip phụ thuộc vào việc có đủ người dùng check-in và đăng Moment tại cùng địa điểm trong khoảng thời gian giới hạn.
+
+Nếu Card Deck thường xuyên trống, người dùng không thể khám phá các Moment hoặc tiếp tục tương tác Like, Match và Chat, dù các chức năng này đã được phát triển hoàn chỉnh.
+
+Vì vậy, cần xác minh Critical Mass trước khi mở rộng Pilot hoặc đánh giá mức độ tương tác sâu hơn.
 
 ## 3. Bằng chứng hiện có (Existing Evidence)
 
-Khảo sát đã được thực hiện với **42 người** và cung cấp tín hiệu ban đầu về những tình huống và rào cản mà Flip có thể giải quyết:
+Nhóm đã thực hiện khảo sát ban đầu với 42 phản hồi, ghi nhận những rào cản khi người tham gia muốn kết nối với người chưa quen, bao gồm thiếu chủ đề mở đầu, lo ngại làm phiền và không xác định được sự quan tâm từ đối phương.
 
-- **Yếu tố được cho là hỗ trợ nhiều nhất:** 18 người chọn chỉ bắt đầu trò chuyện khi cả hai cùng thể hiện sự quan tâm; 8 người chọn tìm hiểu qua một khoảnh khắc thay vì xem hồ sơ đầy đủ; 7 người chọn thể hiện sự quan tâm mà chưa cần bắt chuyện trực tiếp; 6 người chọn biết người kia đang hoặc vừa có mặt tại cùng địa điểm.
-- **Tần suất chú ý đến người lạ trong tháng gần đây:** 15 người trả lời 0 lần; 7 người trả lời 1 lần; 11 người trả lời 2–3 lần; 5 người trả lời trên 5 lần; 4 người không nhớ.
-- **Khó khăn khi muốn làm quen:** 12 người chọn quyết định có nên tiếp cận hay không; 11 người chọn xác định người kia có muốn tiếp tục tương tác hay không; 7 người chọn tìm lý do hoặc chủ đề để bắt đầu.
+Một số yếu tố của Flip nhận được sự quan tâm, đặc biệt là cơ chế chỉ bắt đầu trò chuyện khi hai người cùng thể hiện mong muốn kết nối.
 
-Kết quả gợi ý rằng một số yếu tố của Flip có thể phù hợp với nhu cầu và rào cản giao tiếp của người tham gia. Tuy nhiên, **khảo sát chưa chứng minh rằng sẽ có đủ người dùng check-in tại cùng địa điểm trong cùng khung 2 giờ**. Đây vẫn là giả định cần được kiểm chứng bằng dữ liệu Pilot thực tế.
+Tuy nhiên, khảo sát chủ yếu phản ánh trải nghiệm tự thuật và nhận thức của người tham gia. Kết quả chưa chứng minh rằng người dùng sẽ thực sự check-in, đăng Moment hoặc duy trì đủ Card tại cùng địa điểm trong khung thời gian 2 giờ.
 
+Do đó, A2 vẫn chưa được xác nhận và cần kiểm chứng thông qua dữ liệu sử dụng thực tế hoặc thử nghiệm mô phỏng có kiểm soát. Các phát hiện và giới hạn của khảo sát được trình bày chi tiết tại mục User and Market Research.
 
 ## 4. Những điểm chưa chắc chắn (Uncertainties)
 
-- Có bao nhiêu người dùng check-in hợp lệ tại cùng địa điểm trong mỗi khung 2 giờ?
-- Trung bình mỗi card deck có bao nhiêu card khả dụng, và tỷ lệ deck trống là bao nhiêu?
-- Nếu đã có đủ card, người dùng có Like, tạo Mutual Match và bắt đầu Chat không?
-- Thông báo khi có người dùng mới check-in có giúp người dùng quay lại ứng dụng không?
+- Có bao nhiêu người dùng thực sự sẵn sàng check-in và đăng Moment tại địa điểm Pilot?
+- Số lượng check-in hợp lệ phân bố như thế nào theo địa điểm và khung thời gian?
+- Trung bình mỗi Discovery Session có bao nhiêu Card khả dụng và tỷ lệ Card Deck trống là bao nhiêu?
+- Critical Mass có thể duy trì qua nhiều khung giờ hay chỉ xuất hiện khi có người tham gia được bố trí trước?
+- Khi đã có đủ Card, người dùng có tiếp tục tương tác Like/Pass hay không?
 
 ## 5. Câu hỏi nghiên cứu (Research Questions)
 
-1. Trong mỗi khung giờ Pilot, số card khả dụng trung bình là bao nhiêu và tỷ lệ card deck trống là bao nhiêu?
-2. Các chỉ số Critical Mass có duy trì ở mức chấp nhận được qua nhiều khung giờ tại địa điểm Pilot không?
-3. Khi card deck có hồ sơ, tỷ lệ Like, Mutual Match và bắt đầu Chat đạt mức nào?
-4. Nếu đủ card nhưng ít tương tác, những yếu tố nào có thể giải thích kết quả này?
+### Primary Research Questions – Critical Mass
+
+1. Trung bình mỗi Discovery Session tại địa điểm Pilot có bao nhiêu Available Cards và tỷ lệ Empty Deck là bao nhiêu?
+2. Các chỉ số này thay đổi như thế nào giữa các khung giờ và những đợt thử nghiệm?
+3. Mật độ người dùng check-in có đủ để duy trì trải nghiệm Discovery mà không phụ thuộc hoàn toàn vào việc tổ chức người tham gia trước hay không?
+
+### Secondary Research Question – Engagement
+
+Khi Card Deck có nội dung, người dùng có tiếp tục thực hiện các thao tác Like/Pass hay không?
+
+Câu hỏi bổ sung giúp đánh giá trải nghiệm nhưng không được sử dụng thay thế bằng chứng kiểm chứng A2.
 
 ## 6. Phương pháp nghiên cứu (Research Method)
 
-Nhóm triển khai **Pilot giới hạn tại một địa điểm có mật độ người trẻ cao**, chẳng hạn thư viện, căn tin khu học xá hoặc sân trường, trong các khung giờ đã xác định. Chưa mở rộng diện rộng ở giai đoạn đầu.
+Nhóm dự kiến triển khai **Pilot** giới hạn tại một địa điểm thuộc phạm vi người dùng mục tiêu, chẳng hạn thư viện, khu tự học hoặc khu vực sinh hoạt chung trong trường.
 
 Nhóm ghi nhận dữ liệu sử dụng theo từng khung 2 giờ và theo địa điểm. Hai nhóm chỉ số được phân tích riêng biệt:
 
 ### Primary Metrics – Critical Mass (kiểm chứng A2)
 
-- **Số card khả dụng trung bình:** Số card đủ điều kiện hiển thị trung bình trong mỗi card deck sau một lượt check-in hợp lệ.
-- **Tỷ lệ deck trống:** Tỷ lệ lượt check-in hợp lệ mà người dùng không có card nào để khám phá.
+- **Average Available Cards per Session:** Tổng số Available Cards chia cho tổng số Discovery Session hợp lệ, bao gồm phiên có 0 Card
+- **Empty Deck Rate:** Số Discovery Session có 0 Card chia cho tổng số Discovery Session hợp lệ
+- **Check-in Density:** Số lượng check -in hợp lệ và số người check-in duy nhất theo địa điểm, khung thời gian
+Các phiên lỗi kỹ thuật được thống kê riêng và không đưa vào mẫu số của hai chỉ số Discovery.
 
 ### Secondary Metrics – Engagement (đánh giá tương tác)
 
-- Tỷ lệ Like trên số card được xem.
-- Tỷ lệ Mutual Match.
-- Tỷ lệ Match có ít nhất một tin nhắn được gửi.
-- Tỷ lệ người dùng quay lại sau thông báo.
+Nếu prototype hoặc MVP hỗ trợ tương tác, nhóm có thể ghi nhận:
 
-Primary Metrics trực tiếp cho biết Flip có tạo đủ card để khám phá hay không. Secondary Metrics cho biết người dùng tương tác như thế nào khi card đã có sẵn; các chỉ số này **không trực tiếp xác nhận hoặc bác bỏ A2**.
+- Tỷ lệ Like trên số Card được xem
+- Tỷ lệ người dùng thực hiện Like/Pass khi có Card khả dụng
+- Phản hồi của người tham gia về nguyên nhân không tiếp tục khám phá hoặc tương tác
 
-Trước khi chạy Pilot, nhóm cần thống nhất ngưỡng đánh giá cho số card khả dụng trung bình và tỷ lệ deck trống. Có thể dùng mức tối thiểu 3 card khả dụng làm ngưỡng thử nghiệm ban đầu, nhưng đây là tiêu chí do nhóm đề xuất, không phải kết quả đã được khảo sát xác nhận. Sau mỗi phiên, nhóm có thể hỏi nhanh người dùng về nguyên nhân không Like hoặc không tiếp tục trò chuyện.
+Các chỉ số này giúp nhận diện vấn đề về trải nghiệm Moment-first nhưng không trực tiếp xác nhận hoặc bác bỏ Critical Mass.
 
 ## 7. Đối tượng nghiên cứu (Participants)
 
-Người tham gia là người trưởng thành từ 18 tuổi trở lên, chủ yếu là sinh viên hoặc người trẻ đi làm đang có mặt tại địa điểm Pilot và đồng ý sử dụng thử. 
+Người tham gia Pilot là sinh viên từ 18 tuổi trở lên tại Trường Đại học Bách khoa – ĐHQG-HCM, đang có mặt tại địa điểm thử nghiệm và tự nguyện tham gia. Nhóm có thể tổ chức thử nghiệm với người tham gia được mời trước để đánh giá quy trình check-in và khả năng tạo Card Deck.
+
+Tuy nhiên, để nghiên cứu Critical Mass trong điều kiện sử dụng tự nhiên, nhóm cũng cần quan sát mức độ tham gia không được bố trí sẵn khi có điều kiện triển khai. Thông tin thu thập được giới hạn ở dữ liệu cần thiết cho việc đánh giá và được xử lý theo nguyên tắc bảo vệ quyền riêng tư.
 
 ## 8. Bằng chứng ủng hộ giả định (Supporting Evidence)
 
 **Đối với Critical Mass – A2:**
 
-- Số card khả dụng trung bình đạt ngưỡng nhóm đã xác định.
-- Tỷ lệ deck trống thấp và kết quả được duy trì qua nhiều khung giờ Pilot.
+- Số Available Cards trung bình đáp ứng ngưỡng tham chiếu đã xác định
+- Empty Deck Rate nằm trong giới hạn chấp nhận được
+- Kết quả tương đối ổn định qua nhiều phiên và khung giờ thử nghiệm
+- Có bằng chứng về khả năng duy trì mật độ người tham gia, không chỉ trong các phiên được tổ chức sẵn
 
 **Đối với Engagement – đánh giá bổ sung:**
 
-- Người dùng Like, tạo Mutual Match và bắt đầu Chat sau khi xem card.
-- Thông báo giúp một phần người dùng quay lại ứng dụng.
+- Người dùng Like, tạo Mutual Match và bắt đầu Chat sau khi xem card
+- Thông báo giúp một phần người dùng quay lại ứng dụng
 
-**Quyết định:** Keep/Scale A2 khi Primary Metrics đáp ứng ngưỡng qua nhiều phiên Pilot. Kết quả Engagement được dùng để quyết định cách cải thiện trải nghiệm, không thay thế bằng chứng về Critical Mass.
+**Potential Decision - Keep:** Tiếp tục sử dụng mô hình Discovery hiện tại trong giai đoạn phát triển tiếp theo nếu các chỉ số chính đáp ứng tiêu chí và bằng chứng đủ tin cậy trong phạm vi Pilot. Kết quả tích cực từ Pilot có kiểm soát chỉ hỗ trợ đánh giá tính khả thi ban đầu, chưa đủ để khẳng định Critical Mass sẽ được duy trì khi triển khai rộng rãi.
 
 ## 9. Bằng chứng bác bỏ hoặc đặt nghi vấn (Contradictory Evidence)
 
 **Đối với Critical Mass – A2:**
 
-- Số card khả dụng trung bình thấp hơn ngưỡng đã đặt.
-- Tỷ lệ deck trống cao hoặc kết quả thay đổi mạnh giữa các khung giờ.
+- Số Available Cards trung bình thấp hơn ngưỡng tham chiếu đã xác định
+- Empty Deck Rate vượt giới hạn chấp nhận được
+- Card Deck chỉ có đủ nội dung trong các phiên được bố trí nhiều người tham gia trước
+- Mật độ check-in thay đổi mạnh hoặc không duy trì được qua các khung giờ thử nghiệm
 
-**Quyết định:** Revise nếu vấn đề có thể được cải thiện bằng cách thay đổi địa điểm, khung giờ, phương pháp thu hút người dùng hoặc thiết kế trải nghiệm. Cân nhắc Drop hoặc thay đổi hướng tiếp cận nếu nhiều đợt Pilot vẫn không tạo đủ mật độ người dùng hoặc không tạo ra tương tác có ý nghĩa.
+**Potential Decision – Revise:** Điều chỉnh địa điểm Pilot, khung giờ triển khai, cách tiếp cận người dùng hoặc phạm vi Discovery nếu kết quả cho thấy mật độ tham gia chưa phù hợp.
 
-**Đối với Engagement:**
+**Potential Decision - Reject:** Cân nhắc thay đổi mô hình Discovery nếu các thử nghiệm đủ tin cậy, được lặp lại trong những điều kiện phù hợp mà vẫn không thể duy trì số Card cần thiết.
 
 Nếu số card khả dụng đạt ngưỡng nhưng Like, Mutual Match hoặc Chat thấp, A2 chưa bị bác bỏ. Kết quả này đặt nghi vấn về sức hấp dẫn của card, trải nghiệm tương tác hoặc mức độ phù hợp của giải pháp và cần được nghiên cứu riêng.
 
 ## 10. Khi nào chưa thể kết luận? (Inconclusive Evidence)
 
-Kết quả chưa đủ để kết luận nếu Pilot có quá ít người tham gia, thời gian thử nghiệm quá ngắn, địa điểm hoặc khung giờ không đại diện cho nhóm mục tiêu, hay xảy ra lỗi check-in hoặc thông báo. Một phiên có deck trống không đủ để bác bỏ A2.
+Kết quả chưa đủ để kết luận nếu Pilot có:
+
+- Số lượng người tham gia hoặc số phiên Discovery hợp lệ quá ít
+- Thời gian thử nghiệm quá ngắn hoặc các khung giờ chưa đủ đa dạng
+- Có lỗi kỹ thuật ảnh hưởng đến check-in hoặc việc tải Card Deck
+- Kết quả chỉ thu được từ thử nghiệm mô phỏng hoặc người tham gia được bố trí sẵn, chưa phản ánh khả năng thu hút người dùng tự nhiên
+- Các chỉ số không thống nhất hoặc chưa đáp ứng tiêu chí đánh giá đã đặt ra
+
+**Potential Decision – Investigate Further:** Tiếp tục thu thập dữ liệu, mở rộng số phiên quan sát hoặc điều chỉnh phương pháp nghiên cứu trước khi đưa ra quyết định sản phẩm.
 
 Nhóm cần lặp lại Pilot ở nhiều khung giờ, báo cáo Primary Metrics và Secondary Metrics tách biệt, đồng thời phân biệt rõ hai tình huống: **không đủ card để khám phá** và **đủ card nhưng người dùng ít tương tác**.

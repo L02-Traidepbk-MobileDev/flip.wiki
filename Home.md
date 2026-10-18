@@ -2,7 +2,7 @@
 
 > *No check-in, No discovery*
 
-Flip là ứng dụng mobile giúp những người đang ở cùng một địa điểm trong cùng một khoảng thời gian có thể khám phá và kết nối với nhau theo cách tự nhiên, ít áp lực và vẫn đảm bảo quyền riêng tư.
+Flip là ứng dụng di động hỗ trợ những người đang hoặc vừa có mặt tại cùng một địa điểm khám phá và kết nối với nhau thông qua các khoảnh khắc check-in có thời hạn. Ứng dụng hướng tới việc giảm áp lực khi bắt đầu tương tác, đồng thời hạn chế tiết lộ danh tính và thông tin vị trí cá nhân.
 
 ## Thông tin dự án
 

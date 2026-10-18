@@ -15,7 +15,7 @@ Flip là ứng dụng di động hỗ trợ những người đang hoặc vừa 
 ## Thông tin thành viên
 
 | STT | Họ và tên | MSSV | Lớp | Vai trò |
-|---|---|---|---|
+|---|---|---|---|---|
 | 1 | [Nguyễn Ngô Uyên Nhi](https://github.com/arrebol05) | 2312501 | L02 | Nhóm trưởng |
 | 2 | [Dương Khả Vân](https://github.com/KhaVan-oi) | 2313866 | L02 | Thành viên |
 | 3 | [Lưu Bảo Trang](https://github.com/lbt-Chang20) | 2413556 | L02 | Thành viên |

@@ -1,11 +1,11 @@
-### 1. Identified Critical Assumptions
+## 1. Identified Critical Assumptions
 
-#### A1 – Single-player Value: Giá trị cá nhân của Check-in History
+### A1 – Single-player Value: Giá trị cá nhân của Check-in History
 - **Assumption:** Người dùng có thể nhận được giá trị từ việc lưu giữ và xem lại những khoảnh khắc cá nhân thông qua Check-in History, ngay cả khi không hình thành kết nối với người khác.
 - **Why It Matters:** Check-in History được xem là tính năng bổ sung, có thể tạo thêm giá trị sử dụng ngoài hoạt động kết nối xã hội. Tuy nhiên, chưa có bằng chứng cho thấy người dùng thực sự cần một không gian lưu giữ khoảnh khắc trong Flip khi đã có những nền tảng chia sẻ ảnh khác.
 - **Potential Product Decision:** Kết quả nghiên cứu sẽ quyết định có nên phát triển và ưu tiên Check-in History trong các giai đoạn tiếp theo hay không. Tính năng này không phải điều kiện bắt buộc của Core MVP.
 
-#### A2 – Critical Mass: Mật độ check-in và khả năng khám phá
+### A2 – Critical Mass: Mật độ check-in và khả năng khám phá
 - **Assumption:** Tại các địa điểm thử nghiệm, số lượng check-in hợp lệ trong khoảng thời gian giới hạn có thể duy trì trung bình ít nhất **3 Available Cards** mỗi Discovery Session. Đây là ngưỡng tham chiếu ban đầu do nhóm đề xuất, chưa phải tiêu chuẩn đã được kiểm chứng.
 
 > **Definition – Available Cards:**  
@@ -27,14 +27,14 @@
 - **Why It Matters:** Moment-first & Anonymous là một trong những nguyên tắc trải nghiệm cốt lõi của Flip. Tuy nhiên, nội dung khoảnh khắc có thể chưa đủ để người dùng đánh giá sự phù hợp hoặc cảm thấy tin tưởng khi kết nối với người chưa quen.
 - **Potential Product Decision:** Nếu giả định không được hỗ trợ, nhóm cần điều chỉnh cách trình bày Card Deck hoặc bổ sung thông tin phù hợp để hỗ trợ quyết định Like/Pass, đồng thời duy trì nguyên tắc bảo vệ quyền riêng tư.
 
-#### Additional Consideration – Privacy & Safety
+### Additional Consideration – Privacy & Safety
 Privacy & Safety là yêu cầu xuyên suốt quá trình thiết kế và kiểm chứng Flip. Hệ thống cần hạn chế tiết lộ vị trí chính xác, không theo dõi GPS liên tục và hỗ trợ các cơ chế Report, Block/Unmatch.
 
 Bên cạnh khả năng tạo kết nối, nhóm cần xem xét liệu trải nghiệm ẩn danh và thông tin địa điểm có khiến người dùng cảm thấy thiếu an toàn hoặc lo ngại bị nhận diện hay không.
 
 ---
 
-### 3. Critical Assumption Prioritization
+## 2. Critical Assumption Prioritization
 
 Nhóm đánh giá ba giả định theo mức độ ảnh hưởng đến giá trị sản phẩm, tính chưa chắc chắn và khả năng thay đổi quyết định phát triển.
 
@@ -44,21 +44,21 @@ Nhóm đánh giá ba giả định theo mức độ ảnh hưởng đến giá t
 | **A2 – Critical Mass** | High | High | Có thể thay đổi tính khả thi và phạm vi mô hình Discovery | **P1** |
 | **A3 – Moment-first Interaction** | High | High | Có thể thay đổi thiết kế Card Deck và trải nghiệm kết nối | **P2** |
 
-#### Prioritization Rationale
+### Prioritization Rationale
 - **A1 – P3:** Check-in History có thể mang lại giá trị bổ sung nhưng không quyết định khả năng hoạt động của Core MVP.
 - **A2 – P1:** Nếu thiếu Card khả dụng, người dùng không thể tiếp cận giá trị kết nối cốt lõi, bất kể các tính năng Matching và Chat được triển khai tốt.
 - **A3 – P2:** Moment-first ảnh hưởng trực tiếp đến giá trị trải nghiệm và điểm khác biệt của Flip. Nếu giả định không được hỗ trợ, nhóm có thể cần điều chỉnh nội dung Card Deck, bổ sung thông tin phù hợp hoặc xem xét lại cách tiếp cận Photo-first.
 
 ---
 
-### 4. Selected Critical Assumption for Further Investigation
+## 3. Selected Critical Assumption for Further Investigation
 
-#### Selected Assumption: A2 – Critical Mass & Discovery Availability
+### Selected Assumption: A2 – Critical Mass & Discovery Availability
 Nhóm lựa chọn **A2 – Critical Mass** để kiểm chứng trước vì đây là điều kiện quan trọng để mô hình Discovery của Flip có thể tạo ra giá trị thực tế.
 
 Nếu Card Deck thường xuyên không có nội dung, nhóm có thể phải thay đổi chiến lược triển khai, cách thu hút người dùng hoặc phạm vi khám phá. Vì vậy, kết quả kiểm chứng A2 có khả năng làm thay đổi quyết định sản phẩm, thay vì chỉ dẫn đến những điều chỉnh giao diện nhỏ.
 
-#### Evidence to Collect
+### Evidence to Collect
 
 | Metric | Purpose |
 | :--- | :--- |
@@ -71,5 +71,5 @@ Nếu Card Deck thường xuyên không có nội dung, nhóm có thể phải t
 
 *Ngưỡng 3 Cards/Session chỉ là giả thuyết đo lường ban đầu và có thể được điều chỉnh theo dữ liệu thực nghiệm. Các thử nghiệm có người tham gia được bố trí sẵn cũng cần được phân biệt với mật độ người dùng tự nhiên.*
 
-#### Expected Outcome
+### Expected Outcome
 Kết quả kiểm chứng A2 sẽ giúp quyết định liệu mô hình Discovery giới hạn theo địa điểm và thời gian có phù hợp để tiếp tục phát triển, hay cần điều chỉnh chiến lược triển khai trước khi mở rộng sản phẩm.

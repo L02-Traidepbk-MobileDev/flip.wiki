@@ -1,53 +1,32 @@
-# Project Plan – Flip
+# Project Plan
 
-Kế hoạch phát triển Flip được xây dựng dựa trên kết quả Product Discovery, các giả định quan trọng và phạm vi MVP đã xác định.
-
-Trong giai đoạn đầu, nhóm tập trung nghiên cứu vấn đề, khảo sát người dùng, phân tích các giải pháp hiện có và xác định hướng phát triển sản phẩm.
-
-Giai đoạn tiếp theo dự kiến kéo dài 6 tuần, tập trung vào thiết kế, hiện thực và kiểm thử những chức năng cốt lõi của Flip.
+Kế hoạch phát triển Flip được xây dựng dựa trên kết quả Product Discovery, các giả định quan trọng và phạm vi MVP đã xác định. Nhóm tập trung hoàn thiện nền tảng dự án, thiết kế và phát triển luồng kết nối cốt lõi, đồng thời thu thập bằng chứng để đánh giá các quyết định sản phẩm.
 
 **Mục tiêu chính:**
 
-- Hoàn thiện tài liệu và thiết kế hệ thống.
-- Phát triển luồng kết nối cốt lõi từ Check-in đến Chat.
-- Kiểm chứng các giả định quan trọng, đặc biệt là A2 – Critical Mass.
-- Đánh giá kết quả thử nghiệm để xác định hướng phát triển tiếp theo.
+- Hoàn thiện tài liệu và thiết kế hệ thống
+- Phát triển luồng kết nối cốt lõi từ Check-in đến Chat
+- Kiểm chứng các giả định quan trọng, đặc biệt là A2 – Critical Mass
+- Thu thập phản hồi và điều chỉnh phạm vi sản phẩm dựa trên bằng chứng và nguồn lực thực tế
 
-## 1. Development Roadmap
+## 1. Milestones & Deliverables
 
-| Week | Focus | Key Activities | Expected Deliverables |
-| --- | --- | --- | --- |
-| Week 1 | Product Foundation | Hoàn thiện tài liệu nghiên cứu, MVP Scope, User Stories, User Flows và lập backlog | GitHub Wiki và Project Backlog |
-| Week 2 | System Design & Validation | Thiết kế kiến trúc, Database, API, UI cơ bản; thử nghiệm Critical Mass sơ bộ | Architecture, ERD, API Design, UI Draft, Initial Validation |
-| Week 3 | Authentication & Check-in | Phát triển Authentication, Location Verification, Check-in và Moment Posting | Check-in Flow Prototype |
-| Week 4 | Discovery & Interaction | Phát triển Anonymous Discovery Deck, quản lý TTL, Like/Pass | Discovery Flow Prototype |
-| Week 5 | Matching & Communication | Phát triển Mutual Matching, Private Chat và Privacy & Safety cơ bản | Core MVP Integration |
-| Week 6 | Testing & Pilot | Kiểm thử, sửa lỗi, chạy thử tại địa điểm Pilot và đánh giá dữ liệu | Tested MVP, Pilot Results, Updated Documentation |
+Nhóm chia quá trình thực hiện thành các mốc phát triển theo kết quả cần đạt, không cố định theo từng tuần. Thời hạn và tiến độ của từng mốc được quản lý trên GitHub Projects.
 
-Kế hoạch có thể được điều chỉnh dựa trên nguồn lực nhóm, tiến độ thực tế và kết quả kiểm chứng các giả định.
-
-Check-in History và các tính năng mở rộng không thuộc phạm vi triển khai ưu tiên. Push Notification được xem xét nếu nhóm còn đủ thời gian.
-
-## 2. Milestones & Deliverables
-
-Nhóm xác định bốn mốc phát triển chính:
-
-| Milestone | Target | Deliverables |
+| Milestone | Key Activities | Expected Deliverables |
 | --- | --- | --- |
-| M1 – Product Foundation | End of Week 1 | Hoàn thiện Product Discovery, MVP Scope, User Stories, User Flows và Backlog |
-| M2 – System Design | End of Week 2 | Architecture, Database Design, API Specification, UI Draft và kết quả thử nghiệm sơ bộ |
-| M3 – Core MVP | End of Week 5 | Luồng Check-in → Discovery → Like/Pass → Match → Chat có thể chạy thử |
-| M4 – MVP Validation | End of Week 6 | Kết quả kiểm thử, Pilot, đánh giá giả định và tài liệu cập nhật |
+| M1 – Product Foundation | Hoàn thiện Product Discovery, MVP Scope, User Stories, User Flows và lập Backlog | GitHub Wiki, danh sách GitHub Issues và Project Backlog |
+| M2 – System Design & Early Validation | Thiết kế kiến trúc, cơ sở dữ liệu, API và giao diện cơ bản; tổ chức kiểm chứng A2 sơ bộ | Architecture Diagram, ERD, API Specification, UI Draft và kết quả thử nghiệm sơ bộ |
+| M3 – Core MVP Development | Phát triển Authentication, Location Verification, Check-in, Moment Posing, Discovery, Like/Pass, Matching, Chat và các cơ chế an toàn cơ bản | Phiên bản MVP tích hợp có thể chạy thử theo Core User Flow |
+| M4 – Testing & Product Validation | Kiểm thử tích hợp, sửa lỗi, chạy Pilot, đánh giá A2/A3 và cập nhật quyết định sản phẩm | Kết quả kiểm thử, Pilot Results, Assumption Evaluation và tài liệu được cập nhật |
 
-Mỗi milestone được xem là hoàn thành khi các deliverables tương ứng đã được nhóm kiểm tra và chấp nhận.
+Mỗi milestone được xem là hoàn thành khi các đầu ra tương ứng đã được nhóm kiểm tra và chấp nhận. 
 
 ## 3. Task Management
 
-Nhóm sử dụng GitHub Projects để quản lý tiến độ, phân công và theo dõi công việc trong suốt quá trình phát triển.
+Nhóm sử dụng **GitHub Organization, GitHub Repository và GitHub Projects** để quản lý tài liệu, mã nguồn, công việc và tiến độ phát triển.
 
-**Workflow:**
-
-`Backlog → To Do → In Progress → Review → Done`
+**Workflow:** `Backlog → To Do → In Progress → Review → Done`
 
 Mỗi task cần thể hiện:
 
@@ -58,16 +37,16 @@ Mỗi task cần thể hiện:
 - **Status:** Trạng thái thực hiện.
 - **Milestone:** Mốc phát triển tương ứng.
 
-Các task được xây dựng dựa trên MVP Features, User Stories và User Flows, nhằm đảm bảo công việc phát triển có liên hệ với nhu cầu người dùng và định hướng sản phẩm.
+Tiến độ được theo dõi thông qua trạng thái Issues, công việc đã hoàn thành và mức độ hoàn thành các milestone. Nhóm cập nhật kế hoạch khi có thay đổi về phạm vi, nguồn lực hoặc bằng chứng nghiên cứu.
 
 ## 4. Risks & Dependencies
 
 | Risk | Potential Impact | Mitigation |
 | --- | --- | --- |
-| Critical Mass không đủ | Card Deck thường xuyên trống | Pilot tập trung tại địa điểm và khung giờ phù hợp |
-| Location Verification không chính xác | Check-in thất bại hoặc sai địa điểm | Kiểm thử GPS/Geofence trong các điều kiện thực tế |
-| Moment-first chưa đủ hấp dẫn | Người dùng ít đăng Moment hoặc Like | Thử nghiệm prototype và điều chỉnh nội dung Card |
-| Privacy & Safety | Người dùng lo ngại bị nhận diện hoặc quấy rối | Giới hạn thông tin vị trí, hỗ trợ Report/Block |
-| Development Time Constraints | Không hoàn thành MVP đúng kế hoạch | Ưu tiên Core User Flow, trì hoãn tính năng mở rộng |
+| Critical Mass không đủ | Card Deck thường xuyên trống, hạn chế khá năng khám phá | Kiểm chứng sớm tại địa điểm và khung giờ phù hợp; phân biệt Pilot có tuyển người tham gia với mức sử dụng tự nhiên |
+| Location Verification không chính xác | Check-in thất bại hoặc sai địa điểm | Kiểm thử GPS/Geofence trong các điều kiện thực tế và xử lý trường hợp vị trí không đáng tin cậy |
+| Moment-first chưa đủ hấp dẫn | Người dùng ít đăng Moment hoặc ít Like | Thử nghiệm prototype, ghi nhạn phản hồi và điều chỉnh nội dung Card |
+| Privacy & Safety | Nguy cơ tiết lộ thông tin vị trí hoặc tương tác không mong muốn | Không công khai tọa độ/khoảng cách chính xác; tích hợp Report, Block và quy trình xử lý nội dung phù hợp |
+| Development Time Constraints | Các chức năng cốt lõi không hoàn thành hoặc chưa được kiểm thử đầy đủ | Ưu tiên Core User Flow và cơ chế an toàn thiết yếu, hoãn các tính năng mở rộng |
 
 Nhóm sẽ theo dõi các rủi ro trong quá trình thực hiện, điều chỉnh backlog và phạm vi phát triển dựa trên kết quả kiểm thử và nguồn lực thực tế.

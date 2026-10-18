@@ -1,47 +1,53 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>Mobile Product Rationale – Flip</span></h1><h2><span>1. Lý do lựa chọn nền tảng di động</span></h2><p><span>Flip được đề xuất phát triển dưới dạng ứng dụng di động vì công việc cốt lõi của người dùng không chỉ là tìm kiếm và xem khoảnh khắc check-in của những người khác, mà còn là khám phá cơ hội kết nối với những người có thể đang cùng xuất hiện tại một địa điểm ngoài đời thực. Hoạt động này phụ thuộc trực tiếp vào vị trí vật lý, thời điểm sử dụng và khả năng tương tác nhanh của người dùng khi đang di chuyển hoặc ở các địa điểm công cộng như quán cà phê, thư viện và khuôn viên trường đại học.</span></p><p><span>So với một website truyền thống, nền tảng di động phù hợp hơn với bối cảnh sử dụng của Flip nhờ khả năng cung cấp dữ liệu vị trí từ thiết bị, hỗ trợ các tương tác ngắn, gửi thông báo và duy trì trải nghiệm cá nhân hóa trên thiết bị mà người dùng thường mang theo bên mình.</span></p><p><span>Tuy nhiên, lựa chọn nền tảng di động không chỉ dựa trên sự sẵn có của các tính năng như GPS hay thông báo. Giá trị thực sự nằm ở khả năng kết hợp những năng lực này với quy trình check-in có chủ đích và kết nối người dùng ngay tại địa điểm họ đang có mặt.</span></p><h2><span>2. Mối quan hệ giữa nhu cầu người dùng và nền tảng di động</span></h2><h3><span>2.1. Hỗ trợ tương tác trong bối cảnh thực tế</span></h3><p><span>Người dùng Flip có thể mở ứng dụng khi đang ở quán cà phê, thư viện hoặc khuôn viên trường để kiểm tra địa điểm có hỗ trợ Flip thực hiện check-in. Đây thường là những tương tác ngắn, diễn ra trong thời gian rảnh và không nhất thiết được lên kế hoạch trước.</span></p><p><span>Điện thoại di động phù hợp với bối cảnh này vì người dùng có thể truy cập ứng dụng ngay tại địa điểm, thay vì phải tìm một máy tính và mở trình duyệt. Giao diện dạng card cũng phù hợp với các thao tác nhanh như Like, Pass.</span></p><h3><span>2.2. Xác minh địa điểm bằng vị trí thiết bị</span></h3><p><span>Vị trí địa lý là một thành phần quan trọng trong quy trình hoạt động của Flip. Ứng dụng sử dụng vị trí do thiết bị cung cấp để kiểm tra xem người dùng có nằm trong phạm vi cho phép của một địa điểm hay không trước khi chấp nhận check-in.</span></p><p><span>Khả năng truy cập dịch vụ định vị trên điện thoại giúp Flip triển khai quy trình này ngay tại địa điểm thực tế. Việc yêu cầu người dùng chủ động check-in cũng giúp hệ thống tránh phải theo dõi vị trí liên tục trong nền.</span></p><p><span>Cần lưu ý rằng GPS và các dịch vụ định vị không luôn xác định vị trí chính xác, đặc biệt trong nhà hoặc tại những khu vực có tín hiệu yếu. Vì vậy, vị trí thiết bị chỉ nên được xem là một tín hiệu xác minh có giới hạn, không phải bằng chứng tuyệt đối về sự hiện diện của người dùng.</span></p><h3><span>2.3. Tạo trải nghiệm cá nhân và liên tục</span></h3><p><span>Điện thoại thường là thiết bị cá nhân mà người dùng sử dụng để quản lý tài khoản và các cuộc trò chuyện. Việc phát triển Flip trên nền tảng di động cho phép người dùng duy trì trải nghiệm nhất quán từ lúc check-in, tạo Match và trò chuyện.</span></p><p><span>Thông báo đẩy cũng có thể giúp người dùng nhận biết khi có Match mới hoặc tin nhắn mới mà không cần chủ động mở ứng dụng và kiểm tra thường xuyên. Đây là lợi ích phù hợp với quy trình sử dụng của Flip, trong đó việc khám phá có thể diễn ra tại một thời điểm nhưng cuộc trò chuyện có thể tiếp tục sau đó.</span></p>
+## 1. Lý do lựa chọn nền tảng di động
 
-## 3. Các khả năng của thiết bị di động có liên quan
+Flip được đề xuất phát triển dưới dạng ứng dụng di động vì trải nghiệm cốt lõi gắn liền với vị trí thực tế, thời điểm sử dụng và nhu cầu tương tác nhanh của người dùng. Khi đang ở các không gian công cộng như thư viện, quán cà phê hoặc khuôn viên trường, người dùng có thể chủ động check-in, chia sẻ khoảnh khắc và khám phá cơ hội kết nối với những người đang hoặc vừa có mặt tại cùng địa điểm.
 
-| Khả năng                         | Giá trị đối với Flip                                                                                     |
-| -------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Định vị GPS và dịch vụ vị trí    | Hỗ trợ xác minh người dùng có ở gần địa điểm đủ điều kiện để check-in hay không.                         |
-| Tính di động                     | Cho phép người dùng khám phá và check-in ngay khi đang ở quán cà phê, thư viện hoặc khuôn viên trường.   |
-| Tương tác cảm ứng                | Phù hợp với giao diện card và các thao tác nhanh như Like, Pass và gửi tin nhắn.                         |
-| Thông báo đẩy                    | Thông báo về Match mới hoặc tin nhắn mới, giúp người dùng tiếp tục kết nối sau khi rời địa điểm.         |
-| Thiết bị cá nhân                 | Hỗ trợ quản lý tài khoản, tùy chọn quyền riêng tư và các cuộc trò chuyện cá nhân trên cùng một thiết bị. |
-| Xử lý cục bộ và lưu trữ tạm thời | Có thể hỗ trợ lưu trạng thái giao diện hoặc bản nháp tin nhắn khi kết nối mạng không ổn định.            |
+Nền tảng di động phù hợp với bối cảnh này nhờ khả năng kết hợp dịch vụ định vị, Camera, tương tác cảm ứng và thông báo trong một trải nghiệm thống nhất. Thay vì chỉ tận dụng từng tính năng riêng lẻ, Flip sử dụng các khả năng của thiết bị di động để hỗ trợ quy trình kết nối dựa trên địa điểm thực tế, đồng thời hạn chế việc theo dõi vị trí liên tục.
 
+## 2. Mối quan hệ giữa nhu cầu người dùng và khả năng di động
 
-## 4. Hạn chế của nền tảng di động và phương án xử lý
+Các khả năng của thiết bị di động được lựa chọn dựa trên nhu cầu và quy trình tương tác cốt lõi của Flip.
 
-Việc chọn nền tảng di động cũng tạo ra một số hạn chế cần được cân nhắc trong thiết kế hệ thống.
+| Nhu cầu người dùng                            | Khả năng di động        | Giá trị đối với Flip                                                                                   |
+| --------------------------------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------ |
+| Sử dụng ứng dụng ngay tại địa điểm thực tế    | Tính di động            | Cho phép người dùng check-in và khám phá khoảnh khắc tại thư viện, quán cà phê hoặc khuôn viên trường |
+| Xác minh địa điểm trước khi check-in          | GPS & Location Services | Hỗ trợ kiểm tra vị trí thiết bị có nằm trong phạm vi cho phép của địa điểm hay không |
+| Chia sẻ khoảnh khắc cá nhân                   | Camera                  | Hỗ trợ chụp và đăng hình ảnh kèm Micro-caption để tạo nội dung khám phá | Khám phá và thể hiện sự quan tâm nhanh chóng  | Touch Interaction       | Phù hợp với giao diện Card Deck và các thao tác Like/Pass |
+| Duy trì kết nối sau khi có Match              | Personal Device         | Hỗ trợ quản lý tài khoản và tiếp tục cuộc trò chuyện riêng tư trên thiết bị cá nhân |
+| Nhận biết tương tác mới khi không mở ứng dụng | Push Notification       | Có thể thông báo Match hoặc tin nhắn mới trong các phiên bản hỗ trợ tính năng này |
 
-**Quyền riêng tư và quyền truy cập vị trí:** Người dùng có thể từ chối quyền định vị hoặc chỉ cho phép truy cập vị trí trong một số điều kiện. Flip cần giải thích rõ mục đích sử dụng vị trí, chỉ yêu cầu quyền khi cần thiết và cho phép người dùng chủ động check-in. Ứng dụng không cần theo dõi vị trí liên tục trong nền.
+Trong quy trình của Flip, người dùng chủ động thực hiện Location Verification khi cần check-in, thay vì yêu cầu ứng dụng liên tục theo dõi vị trí trong nền. Sau khi check-in thành công, người dùng có thể khám phá các Moment còn hiệu lực tại cùng địa điểm và thực hiện Like/Pass thông qua những thao tác ngắn.
 
-**Độ chính xác của vị trí:** Tín hiệu định vị có thể sai lệch, đặc biệt ở trong nhà. Hệ thống cần lựa chọn bán kính check-in hợp lý, xử lý trường hợp không xác định được vị trí và không khẳng định rằng GPS có thể ngăn chặn hoàn toàn việc giả mạo vị trí.
+Việc sử dụng vị trí thiết bị chỉ hỗ trợ xác minh địa điểm tại thời điểm check-in, không bảo đảm người dùng vẫn đang hiện diện tại đó trong toàn bộ thời hạn của Moment.
 
-**Kết nối mạng không ổn định:** Check-in, tải card deck, cập nhật Match và gửi tin nhắn đều cần kết nối với máy chủ ở những thời điểm nhất định. Ứng dụng nên có trạng thái tải, thông báo lỗi rõ ràng, cơ chế thử lại đối với các thao tác phù hợp và tránh tạo nhiều lượt check-in hoặc tin nhắn trùng lặp. Các chức năng phụ thuộc dữ liệu mới nhất không nên được giả lập như thể vẫn hoạt động đầy đủ khi ngoại tuyến.
+## 3. Hạn chế của nền tảng di động và phương án xử lý
 
-**Dung lượng, cài đặt và khả năng tương thích:** Người dùng phải cài đặt ứng dụng và sử dụng thiết bị tương thích. Việc duy trì ứng dụng trên nhiều phiên bản hệ điều hành cũng làm tăng chi phí phát triển và kiểm thử. Do đó, phạm vi thiết bị hỗ trợ cần được xác định rõ trong MVP.
+Bên cạnh những lợi ích, việc phát triển Flip trên nền tảng di động cũng đặt ra các hạn chế cần được cân nhắc.
 
-**An toàn khi kết nối với người lạ:** Trải nghiệm di động thuận tiện không tự động đảm bảo an toàn cho người dùng. Flip cần tránh hiển thị tọa độ chính xác, khoảng cách chính xác hoặc lịch sử di chuyển công khai; đồng thời cần có cơ chế chặn, báo cáo và hủy Match. Thông tin về sự hiện diện tại địa điểm cần được giới hạn theo thời gian và quyền truy cập. Việc phát hành thực tế cũng cần xác định rõ nhóm tuổi được phép sử dụng và áp dụng biện pháp bảo vệ phù hợp.
+| Hạn chế                             | Ảnh hưởng đối với Flip                                                                                          | Phương án xử lý                                                                                                                          |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| **Quyền truy cập vị trí** | Người dùng có thể từ chối cấp quyền định vị | Giải thích mục đích sử dụng, chỉ yêu cầu quyền khi cần check-in và không theo dõi GPS liên tục |
+| **Độ chính xác của vị trí** | GPS có thể sai lệch, đặc biệt tại các không gian trong nhà | Thiết lập phạm vi check-in phù hợp, xử lý trường hợp vị trí không đáng tin cậy và không xem GPS là bằng chứng tuyệt đối về sự hiện diện |
+| **Kết nối mạng không ổn định** | Check-in, Discovery, Matching và Chat có thể bị gián đoạn | Hiển thị trạng thái tải, thông báo lỗi, hỗ trợ thử lại thao tác phù hợp và hạn chế dữ liệu trùng lặp |
+| **Privacy & Safety** | Thông tin địa điểm và nội dung chia sẻ có thể làm phát sinh rủi ro bị nhận diện hoặc tương tác không mong muốn. | Không công khai tọa độ, khoảng cách chính xác hoặc lịch sử di chuyển; hỗ trợ Report, Block/Unmatch và kiểm soát nội dung |
+| **Cài đặt và tương thích thiết bị** | Người dùng phải cài đặt ứng dụng; quá trình phát triển và kiểm thử phụ thuộc vào hệ điều hành | Xác định rõ nền tảng và phạm vi thiết bị được hỗ trợ trong MVP |
 
-## 5. So sánh với các nền tảng thay thế
+Đặc biệt, Flip cần cân bằng giữa khả năng xác minh địa điểm và quyền riêng tư của người dùng. Hệ thống chỉ nên sử dụng thông tin vị trí cần thiết cho nghiệp vụ check-in, đồng thời tránh tiết lộ dữ liệu có thể giúp người khác xác định vị trí chi tiết của người đăng Moment.
 
-| Tiêu chí                       | Ứng dụng di động                                                                            | Website responsive / PWA                                                                                                      |
-| ------------------------------ | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Sử dụng tại địa điểm thực tế   | Phù hợp với tương tác tức thời và truy cập dịch vụ vị trí trên điện thoại.                  | Có thể sử dụng GPS trên các trình duyệt được hỗ trợ, nhưng trải nghiệm và quyền truy cập phụ thuộc trình duyệt, hệ điều hành. |
-| Tương tác ngắn và thường xuyên | Phù hợp với thao tác mở app, check-in, lật card và trả lời tin nhắn.                        | Có thể hỗ trợ các thao tác tương tự nhưng người dùng thường phải mở trình duyệt hoặc cài PWA.                                 |
-| Thông báo                      | Hỗ trợ thông báo hệ thống, tùy nền tảng và quyền người dùng.                                | Thông báo web có thể sử dụng trên các môi trường tương thích, nhưng mức hỗ trợ và trải nghiệm cài đặt không đồng nhất.        |
-| Phát triển và bảo trì          | Có thể cần xử lý khác biệt giữa các hệ điều hành và quy trình phát hành ứng dụng.           | Dễ phân phối phiên bản mới qua web và có thể giảm chi phí phát hành ban đầu.                                                  |
-| Tiếp cận người dùng mới        | Cần cài đặt ứng dụng trước khi sử dụng.                                                     | Có thể truy cập ngay bằng đường dẫn mà không nhất thiết phải cài ứng dụng.                                                    |
-| Mức độ phù hợp với Flip        | Cao, do trải nghiệm cốt lõi gắn liền với vị trí thực tế và tương tác trên thiết bị cá nhân. | Vẫn khả thi để kiểm chứng ý tưởng hoặc cung cấp các chức năng hồ sơ, quản lý tài khoản và chat.                               |
+## 4. So sánh với các nền tảng thay thế
 
-Website responsive hoặc Progressive Web App (PWA) vẫn có thể giải quyết một phần đáng kể nhu cầu của Flip. Vì vậy, không thể kết luận rằng nền tảng web không phù hợp. Nếu mục tiêu chính chỉ là thử nghiệm quy trình đăng ký, tạo hồ sơ, Like và Match, website có thể là một phương án tiết kiệm chi phí ban đầu.
+Website responsive và Progressive Web App (PWA) cũng có thể đáp ứng nhiều chức năng của Flip. Vì vậy, nhóm xem xét các nền tảng này trước khi lựa chọn hướng phát triển mobile app.
 
-Tuy nhiên, đối với trải nghiệm mà Flip hướng đến, người dùng cần tương tác ngay tại địa điểm thực tế, xác minh vị trí theo yêu cầu và nhận thông báo khi có kết nối mới. Nền tảng di động cung cấp môi trường phù hợp hơn để kết hợp các hoạt động này thành một quy trình thống nhất. 
+| Tiêu chí                         | Ứng dụng di động                                                                        | Website Responsive / PWA                                                                               |
+| -------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **Sử dụng tại địa điểm thực tế** | Phù hợp với việc truy cập nhanh và tương tác trực tiếp trên thiết bị cá nhân | Có thể đáp ứng tương tự thông qua trình duyệt di động hoặc PWA |
+| **Location & Camera**            | Có khả năng tích hợp với dịch vụ vị trí và Camera của thiết bị | Có thể truy cập các khả năng tương ứng trên trình duyệt và thiết bị được hỗ trợ, tùy quyền truy cập |
+| **Tương tác Like/Pass**          | Hỗ trợ trải nghiệm cảm ứng và giao diện Card Deck trong ứng dụng | Có thể triển khai giao diện và thao tác tương tự | 
+| **Thông báo**                    | Hỗ trợ Push Notification thông qua hệ điều hành và quyền người dùng | Web Push có thể hoạt động trên các môi trường tương thích nhưng phụ thuộc trình duyệt và hệ điều hành |
+| **Tiếp cận người dùng mới**      | Thường cần cài đặt ứng dụng trước khi sử dụng | Có thể truy cập ngay bằng đường dẫn, giảm rào cản tiếp cận ban đầu |
+| **Phát triển và bảo trì**        | Cần xem xét khả năng tương thích thiết bị, hệ điều hành và quy trình phát hành | Có thể cập nhật trực tiếp qua web và giảm chi phí phân phối ban đầu |
+| **Mức độ phù hợp với Flip**      | Phù hợp với định hướng trải nghiệm di động gắn với vị trí, Camera và tương tác cá nhân | Phù hợp để kiểm chứng ý tưởng ban đầu hoặc triển khai một số chức năng cốt lõi |
 
-</body>
-</html>
+Website hoặc PWA vẫn là phương án khả thi, đặc biệt khi mục tiêu là thử nghiệm ý tưởng với chi phí triển khai và rào cản tiếp cận thấp. Các chức năng như đăng nhập, đăng Moment, Like/Pass và Chat đều có thể được triển khai trên nền tảng web phù hợp.
+
+Tuy nhiên, nhóm lựa chọn ứng dụng di động làm nền tảng phát triển chính vì Flip hướng đến trải nghiệm sử dụng thường xuyên trên thiết bị cá nhân, gắn với hoạt động check-in tại địa điểm thực tế, chụp ảnh khoảnh khắc và duy trì tương tác sau khi hình thành Match. Việc kết hợp các khả năng này trong một ứng dụng thống nhất được kỳ vọng mang lại trải nghiệm phù hợp hơn với bối cảnh sử dụng của người dùng mục tiêu.

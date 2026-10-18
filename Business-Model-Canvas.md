@@ -23,8 +23,8 @@ Cho phép khám phá qua một khoảnh khắc thay vì xem hồ sơ cá nhân �
 ### CUSTOMER/USER (Khách hàng/Người dùng):   
 
 - User:
-* Primary users: Sinh viên hoặc người đi làm từ 18-25 tuổi.
-* Potential users: Người đi làm từ 25-35 tuổi.
+Primary users: Sinh viên hoặc người đi làm từ 18-25 tuổi.
+Potential users: Người đi làm từ 25-35 tuổi.
 
 - Tính cách: Hướng nội đến trung tính (ambivert), ngần ngại giao tiếp lạnh (cold approach)
 

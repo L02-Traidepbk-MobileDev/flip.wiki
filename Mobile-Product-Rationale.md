@@ -43,6 +43,5 @@ Website responsive hoặc Progressive Web App (PWA) vẫn có thể giải quy�
 
 Tuy nhiên, đối với trải nghiệm mà Flip hướng đến, người dùng cần tương tác ngay tại địa điểm thực tế, xác minh vị trí theo yêu cầu và nhận thông báo khi có kết nối mới. Nền tảng di động cung cấp môi trường phù hợp hơn để kết hợp các hoạt động này thành một quy trình thống nhất. 
 
-<h2><span>6. Kết luận</span></h2><p><span>Flip nên được phát triển theo hướng mobile-first vì nền tảng di động phù hợp trực tiếp với bối cảnh sử dụng và công việc cốt lõi của người dùng: khám phá cơ hội kết nối tại một địa điểm thực tế, chủ động xác nhận sự hiện diện, tiếp tục trò chuyện sau khi có Match.</span></p><p><span>Lợi thế của nền tảng di động không chỉ nằm ở GPS hay thông báo riêng lẻ, mà ở khả năng kết hợp tính di động, dịch vụ vị trí, tương tác cảm ứng và thông báo trong một trải nghiệm liền mạch.</span></p></body></html><!--EndFragment-->
 </body>
 </html>

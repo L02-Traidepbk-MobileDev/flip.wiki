@@ -4,31 +4,39 @@
 
 ### PROBLEM (Vấn đề)   
 
-Người trẻ (đặc biệt là nhóm hướng nội) có rào cản tâm lý e ngại, sợ bị từ chối khi muốn bắt chuyện làm quen với một người lạ ở cùng không gian công cộng ngoài đời thực.
+Người trẻ có nhu cầu mở rộng kết nối xã hội có thể gặp những rào cản khi muốn bắt chuyện với người chưa quen tại cùng một không gian công cộng, như e ngại bị từ chối, lo làm phiền hoặc không biết đối phương có mong muốn tương tác hay không.
 
-Các dating app hiện có chưa đáp ứng tốt nhu cầu kết nối tại cùng địa điểm và thời điểm.
+Các ứng dụng kết nối hiện có đã hỗ trợ khám phá và làm quen theo nhiều hình thức. Tuy nhiên, nhóm nhận diện cơ hội nghiên cứu mô hình kết nối tập trung vào những người đã check-in tại cùng một địa điểm trong khoảng thời gian giới hạn.
 
 ### SOLUTION (Giải pháp) 
   
-Ứng dụng mobile "Same place / Same time" dựa trên Location Services, cho phép người dùng check-in ẩn danh bằng một bức ảnh chụp khoảnh khắc tại địa điểm đó (hiển thị trong vòng 2 tiếng), kết nối thông qua việc lật thẻ ảnh (Flip) và yêu cầu Mutual Match (cùng Like) để mở khóa phòng Chat
+Flip là ứng dụng di động hỗ trợ kết nối ẩn danh dựa trên mô hình **Same Place, Same Time**. 
+
+Người dùng xác minh vị trí để check-in, đăng ảnh khoảnh khắc kèm Micro-caption và khám phá các Moment còn hiệu lực tại cùng địa điểm trong thời hạn TTL 2 giờ.
+
+Người dùng thể hiện sự quan tâm thông qua Like/Pass. Khi hai người cùng Like, hệ thống tạo Mutual Match và mở Private Chat.
 
 ### VALUE (Giá trị mang lại)  
  
-Giảm áp lực khi chủ động tiếp cận và giúp người dùng nhận biết sự quan tâm từ 2 phía trước khi trò chuyện.
+- Giảm áp lực khi chủ động tiếp cận và giúp người dùng nhận biết sự quan tâm từ 2 phía trước khi trò chuyện.
+- Sử dụng bối cảnh địa điểm và nội dung khoảnh khắc làm điểm chung để bắt đầu tương tác
+- Hỗ trợ xác định sự quan tâm từ hai phía thông qua Mutual Matching
+- Hạn chế tiết lộ danh tính và thông tin vị trí chi tiết trong quá trình Discovery
 
-Cho phép khám phá qua một khoảnh khắc thay vì xem hồ sơ cá nhân đầy đủ ngay từ đầu
+Các giá trị trên là đề xuất của Flip và cần tiếp tục được kiểm chứng thông qua trải nghiệm người dùng.
 
 ## **2. SELL (Bán hàng & Người dùng)**
 
 ### CUSTOMER/USER (Khách hàng/Người dùng):   
 
-- User:
-Primary users: Sinh viên hoặc người đi làm từ 18-25 tuổi.
-Potential users: Người đi làm từ 25-35 tuổi.
+- Người dùng:
+Primary users: Sinh viên và người trẻ từ 18–25 tuổi có nhu cầu mở rộng kết nối xã hội, đặc biệt là những người gặp khó khăn khi chủ động bắt chuyện
+Potential users: Người trưởng thành từ 25-35 tuổi có nhu cầu kết nối trong bối cảnh thực tế
+Pilot Users: Sinh viên tại Trường Đại học Bách khoa - ĐHQG-HCM
 
 - Tính cách: Hướng nội đến trung tính (ambivert), ngần ngại giao tiếp lạnh (cold approach)
 
-- Xu hướng: Thường xuyên lưu trú tại các không gian công cộng như thư viện, quán cà phê làm việc, khuôn viên trường học, muốn làm quen với người mới trong bối cảnh thực tế và gặp khó khăn khi quyết định tiếp cận hoặc xác định sự quan tâm của đối phương
+- Xu hướng: Thường xuyên học tập, làm việc hoặc sinh hoạt tại thư viện, quán cà phê, khu tự học và những không gian chung; có mong muốn làm quen với người mới nhưng chưa có bối cảnh hoặc phương thức tiếp cận phù hợp
 
 ### ADVANTAGE (Lợi thế cạnh tranh)
 
@@ -43,14 +51,14 @@ Potential users: Người đi làm từ 25-35 tuổi.
 - Tỷ lệ Discovery Deck trống (Empty Deck Rate)
 - Số lượt check-in hợp lệ theo địa điểm và khung thời gian
 
-**Secondary Metrics – Engagement:**
+**Secondary Metrics – Adoption & Engagement:**
 
 - Tỷ lệ xem card dẫn đến Like
 - Tỷ lệ Mutual Match
 - Tỷ lệ Match có ít nhất một tin nhắn được gửi
 - Tỷ lệ quay lại sau thông báo và User Retention
 
-Số lượng Active Users và User Retention trong kỳ Pilot
+Các chỉ số Critical Mass được ưu tiên trong giai đoạn Pilot. Các chỉ số Adoption và Engagement hỗ trợ đánh giá mức độ tham gia và chất lượng trải nghiệm kết nối.
 
 ## **3. BUSINESS MODEL (Mô hình kinh doanh)**   
 

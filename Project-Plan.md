@@ -1,5 +1,3 @@
-# Project Plan
-
 Kế hoạch phát triển Flip được xây dựng dựa trên kết quả Product Discovery, các giả định quan trọng và phạm vi MVP đã xác định. Nhóm tập trung hoàn thiện nền tảng dự án, thiết kế và phát triển luồng kết nối cốt lõi, đồng thời thu thập bằng chứng để đánh giá các quyết định sản phẩm.
 
 **Mục tiêu chính:**
@@ -9,7 +7,7 @@ Kế hoạch phát triển Flip được xây dựng dựa trên kết quả Pro
 - Kiểm chứng các giả định quan trọng, đặc biệt là A2 – Critical Mass
 - Thu thập phản hồi và điều chỉnh phạm vi sản phẩm dựa trên bằng chứng và nguồn lực thực tế
 
-## 1. Milestones & Deliverables
+# 1. Milestones & Deliverables
 
 Nhóm chia quá trình thực hiện thành các mốc phát triển theo kết quả cần đạt, không cố định theo từng tuần. Thời hạn và tiến độ của từng mốc được quản lý trên GitHub Projects.
 
@@ -22,7 +20,7 @@ Nhóm chia quá trình thực hiện thành các mốc phát triển theo kết 
 
 Mỗi milestone được xem là hoàn thành khi các đầu ra tương ứng đã được nhóm kiểm tra và chấp nhận. 
 
-## 3. Task Management
+# 2. Task Management
 
 Nhóm sử dụng **GitHub Organization, GitHub Repository và GitHub Projects** để quản lý tài liệu, mã nguồn, công việc và tiến độ phát triển.
 
@@ -39,7 +37,7 @@ Mỗi task cần thể hiện:
 
 Tiến độ được theo dõi thông qua trạng thái Issues, công việc đã hoàn thành và mức độ hoàn thành các milestone. Nhóm cập nhật kế hoạch khi có thay đổi về phạm vi, nguồn lực hoặc bằng chứng nghiên cứu.
 
-## 4. Risks & Dependencies
+# 3. Risks & Dependencies
 
 | Risk | Potential Impact | Mitigation |
 | --- | --- | --- |

@@ -12,6 +12,14 @@ Flip là ứng dụng di động hỗ trợ những người đang hoặc vừa 
 - **Class:** L02
 - **Group:** Traidepbk
 
+## Thông tin thành viên
+
+| STT | Họ và tên | MSSV | Lớp | Vai trò |
+|---|---|---|---|
+| 1 | [Nguyễn Ngô Uyên Nhi](https://github.com/arrebol05) | 2312501 | L02 | Nhóm trưởng |
+| 2 | [Dương Khả Vân](https://github.com/KhaVan-oi) | 2313866 | L02 | Thành viên |
+| 3 | [Lưu Bảo Trang](https://github.com/lbt-Chang20) | 2413556 | L02 | Thành viên |
+| 4 | [Thân Thiên Kim](https://github.com/ThienKim52) | 2311795 | L01 | Thành viên |
 
 ## Cấu trúc tài liệu
 
@@ -27,3 +35,9 @@ Flip là ứng dụng di động hỗ trợ những người đang hoặc vừa 
 10. [User Stories](User-Stories)
 11. [User Flows](User-Flows)
 12. [Project Plan](Project-Plan)
+
+## Liên kết dự án
+- **GitHub Organization:** [L02-Traidepbk-MobileDev](https://github.com/L02-Traidepbk-MobileDev)
+- **GitHub Repository:** [Flip Repository](https://github.com/L02-Traidepbk-MobileDev/flip)
+- **GitHub Project:** [GitHub Project](https://github.com/orgs/L02-Traidepbk-MobileDev/projects/2)
+- **Research Evidence:** (To be updated)

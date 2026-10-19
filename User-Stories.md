@@ -1,4 +1,6 @@
-### User story 1: **Là một** người đang ở tại một địa điểm, **tôi muốn** chụp lại khoảnh khắc, **để có thể** chia sẻ với những người xung quanh.
+### US-01 - Check-in & Moment Posing
+
+User story: **Là một** người đang ở tại một địa điểm, **tôi muốn** chụp lại khoảnh khắc, **để có thể** chia sẻ với những người xung quanh.
 
 
 | Nhóm | Tiêu chí | Kết quả chấp nhận |
@@ -11,7 +13,9 @@
 | Hủy | Người dừng trước khi đăng | Không lấy vị trí. Không ai thấy ảnh, và ảnh không được lưu |
 
 
-### User story 2: **Là một** người dùng quay lại ứng dụng, **tôi muốn** truy cập tài khoản nhanh chóng, **để có thể** tiếp tục hoạt động trước đó.
+### US-02 – Authentication
+
+User story: **Là một** người dùng quay lại ứng dụng, **tôi muốn** truy cập tài khoản nhanh chóng, **để có thể** tiếp tục hoạt động trước đó.
 
 
 | Nhóm         | Tiêu chí                                                       | Kết quả chấp nhận                                                 |
@@ -22,7 +26,9 @@
 | Tải lại      | Người đã xóa ứng dụng rồi cài lại, và muốn vào tài khoản cũ    | Phải đăng nhập lại mới vào được tài khoản đó                      |
 
 
-### User story 3: **Là một** người đang chia sẻ khoảnh khắc, **tôi muốn** gắn một caption về mood của mình, **để có thể** chia sẽ với người khác.
+### US-02 – Authentication
+
+User story: **Là một** người đang chia sẻ khoảnh khắc, **tôi muốn** gắn một caption về mood của mình, **để có thể** chia sẽ với người khác.
 
 
 | Nhóm             | Tiêu chí                         | Kết quả chấp nhận                           |
@@ -32,7 +38,9 @@
 | Quá dài          | Câu dài hơn 50 ký tự             | Chặn người dùng nhập kí tự số 51            |
 
 
-### User story 4: **Là một** người đã chụp ảnh check-in xong, **tôi muốn** xem lần lượt khoảnh khắc của những người xung quanh, **để có thể** khám phá và chọn người mình muốn làm quen.
+### US-04 – Anonymous Discovery
+
+User story: **Là một** người đã chụp ảnh check-in xong, **tôi muốn** xem lần lượt khoảnh khắc của những người xung quanh, **để có thể** khám phá và chọn người mình muốn làm quen.
 
 
 | Nhóm                  | Tiêu chí                                                   | Kết quả chấp nhận                                                  |
@@ -45,7 +53,9 @@
 | Check-in hết hiệu lực | Check-in của người xem đã hết hiệu lực                     | Không mở được khoảnh khắc của người xung quanh                     |
 
 
-### User story 5: **Là một** người muốn đăng ảnh khoảnh khắc, **tôi muốn** người xem chỉ biết tôi đang ở cùng địa điểm, **để có thể** đăng mà không bị lộ chỗ đang ngồi quá chính xác, phòng khi có người muốn làm phiền hoặc tìm đến mình.
+### US-05 – Location Privacy
+
+User story: **Là một** người muốn đăng ảnh khoảnh khắc, **tôi muốn** người xem chỉ biết tôi đang ở cùng địa điểm, **để có thể** đăng mà không bị lộ chỗ đang ngồi quá chính xác, phòng khi có người muốn làm phiền hoặc tìm đến mình.
 
 
 | Nhóm            | Tiêu chí                           | Kết quả chấp nhận                                                                    |
@@ -54,7 +64,9 @@
 | Vị trí chi tiết | Cùng màn hình đó                   | Không thấy tọa độ, số mét, bản đồ vị trí người đăng, hay đường đi tới chỗ người đăng |
 
 
-### User story 6: **Là một** người thấy một khoảnh khắc mình thích, **tôi muốn** bày tỏ là mình quan tâm rồi xem tiếp, **để có thể** khám phá nhiều khoảnh khắc hơn.
+### US-06 – Like Moment
+
+User story: **Là một** người thấy một khoảnh khắc mình thích, **tôi muốn** bày tỏ là mình quan tâm rồi xem tiếp, **để có thể** khám phá nhiều khoảnh khắc hơn.
 
 
 | Nhóm              | Tiêu chí                | Kết quả chấp nhận                                  |
@@ -64,7 +76,9 @@
 | Chưa được đáp lại | Người kia chưa Like lại | Vẫn chưa có cuộc trò chuyện                        |
 
 
-### User story 7: **Là một** người không quan tâm đến một khoảnh khắc, **tôi muốn** bỏ qua và xem người tiếp theo, **để có thể** chỉ giữ lại người mình muốn làm quen.
+### US-07 – Pass Moment
+
+User story: **Là một** người không quan tâm đến một khoảnh khắc, **tôi muốn** bỏ qua và xem người tiếp theo, **để có thể** chỉ giữ lại người mình muốn làm quen.
 
 
 | Nhóm             | Tiêu chí                        | Kết quả chấp nhận                                                                                                      |
@@ -74,7 +88,9 @@
 | Không nói chuyện | Chỉ có Pass, không có Like chéo | Hai người không có cuộc trò chuyện từ lượt này                                                                         |
 
 
-### User story 8: **Là một** người đã bày tỏ quan tâm tới một khoảnh khắc, **tôi muốn** được kết nối với người đó khi họ cũng quan tâm tới khoảnh khắc của tôi, **để có thể** chắc cuộc trò chuyện bắt đầu từ cả hai phía.
+### US-08 – Mutual Matching
+
+User story: **Là một** người đã bày tỏ quan tâm tới một khoảnh khắc, **tôi muốn** được kết nối với người đó khi họ cũng quan tâm tới khoảnh khắc của tôi, **để có thể** chắc cuộc trò chuyện bắt đầu từ cả hai phía.
 
 
 | Nhóm        | Tiêu chí                                    | Kết quả chấp nhận                          |
@@ -84,7 +100,9 @@
 | Đáp lại sau | Người thứ hai Like sau người thứ nhất       | Match xuất hiện tại thời điểm Like thứ hai |
 
 
-### User story 9: **Là một** người vừa được kết nối vì cả hai cùng quan tâm, **tôi muốn** nhắn tin riêng với người đó, **để có thể** làm quen trước khi quyết định có gặp trực tiếp hay không.
+### US-09 – Private Chat
+
+User story: **Là một** người vừa được kết nối vì cả hai cùng quan tâm, **tôi muốn** nhắn tin riêng với người đó, **để có thể** làm quen trước khi quyết định có gặp trực tiếp hay không.
 
 
 | Nhóm       | Tiêu chí                     | Kết quả chấp nhận                                                    |
@@ -94,7 +112,9 @@
 | Chưa Match | Hai người chưa Like lẫn nhau | Không gửi được tin nhắn, và không thấy tên hay ảnh đại diện của nhau |
 
 
-### User story 10: **Là một** người đang xem khoảnh khắc, **tôi muốn** report một ảnh spam hoặc phản cảm, **để có thể** giúp ảnh đó rời khỏi nơi mọi người cùng chỗ đang xem.
+### US-10 – Report Moment
+
+User story: **Là một** người đang xem khoảnh khắc, **tôi muốn** report một ảnh spam hoặc phản cảm, **để có thể** giúp ảnh đó rời khỏi nơi mọi người cùng chỗ đang xem.
 
 
 | Nhóm       | Tiêu chí                                                 | Kết quả chấp nhận                    |
@@ -104,7 +124,9 @@
 |            |                                                          |                                      |
 
 
-### User story 11: **Là một** người đang khám phá tại một địa điểm, **tôi muốn** người nhiều lần bị gỡ ảnh phải rời khỏi không gian chung, **để có thể** không gặp lại nội dung xấu từ cùng một người.
+### US-11 – Account Restriction
+
+User story: **Là một** người đang khám phá tại một địa điểm, **tôi muốn** người nhiều lần bị gỡ ảnh phải rời khỏi không gian chung, **để có thể** không gặp lại nội dung xấu từ cùng một người.
 
 
 | Nhóm    | Tiêu chí                               | Kết quả chấp nhận                                                                                           |
@@ -114,7 +136,9 @@
 | Ba lần  | Tài khoản đủ 3 ảnh bị ẩn               | Tài khoản không còn check-in và không còn khoảnh khắc để người khác xem, cho đến hết pilot, không tự mở lại |
 
 
-### User story 12: **Là một** người đã rời ứng dụng sau khi chụp ảnh check-in, **tôi muốn** được báo khi có người quan tâm tới mình, khi cả hai cùng muốn nói chuyện, hoặc khi có tin nhắn mới, **để có thể** phản hồi kịp lúc mình không đang mở ứng dụng.
+### US-12 – Push Notification (Out of MVP)
+
+User story: **Là một** người đã rời ứng dụng sau khi chụp ảnh check-in, **tôi muốn** được báo khi có người quan tâm tới mình, khi cả hai cùng muốn nói chuyện, hoặc khi có tin nhắn mới, **để có thể** phản hồi kịp lúc mình không đang mở ứng dụng.
 
 
 | Nhóm                  | Tiêu chí                                                        | Kết quả chấp nhận                                           |
@@ -125,7 +149,9 @@
 | Bị bỏ qua             | Người khác chỉ Pass khoảnh khắc của mình                        | Mình không nhận được lời báo từ chối                        |
 | Chưa làm hạng mục này | Phiên bản chưa có thông báo đẩy                                 | Like, Match và tin nhắn vẫn còn khi mình tự mở lại ứng dụng |
 
-### Check-in History (Out of MVP): **Là một** người đã từng check-in, **tôi muốn** xem lại những khoảnh khắc của chính mình, **để có thể** nhớ lại nơi mình đã ở và mood của mình lúc đó.
+### Future US – Check-in History (Out of MVP)
+
+User Story: **Là một** người đã từng check-in, **tôi muốn** xem lại những khoảnh khắc của chính mình, **để có thể** nhớ lại nơi mình đã ở và mood của mình lúc đó.
 
 
 | Nhóm                      | Tiêu chí                          | Kết quả chấp nhận                                            |

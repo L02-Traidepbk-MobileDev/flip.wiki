@@ -41,4 +41,4 @@ Flip là ứng dụng di động hỗ trợ những người đang hoặc vừa 
 - **GitHub Organization:** [L02-Traidepbk-MobileDev](https://github.com/L02-Traidepbk-MobileDev)
 - **GitHub Repository:** [Flip Repository](https://github.com/L02-Traidepbk-MobileDev/flip)
 - **GitHub Project:** [GitHub Project](https://github.com/orgs/L02-Traidepbk-MobileDev/projects/2)
-- **Research Evidence:** [Form Research](https://forms.gle/4Z4bdyyeihpenpA9A) [Research Evidence](https://docs.google.com/forms/d/1hH1sFjI6P4op3MpZPK1jAXIDyFgt-RpDkZq97PRYkm8/viewanalytics)
+- **Research Evidence:** [Form Research](https://forms.gle/4Z4bdyyeihpenpA9A), [Research Evidence](https://docs.google.com/forms/d/1hH1sFjI6P4op3MpZPK1jAXIDyFgt-RpDkZq97PRYkm8/viewanalytics)

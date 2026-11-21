@@ -37,6 +37,13 @@ Flip là ứng dụng di động hỗ trợ những người đang hoặc vừa 
 11. [User Flows](User-Flows)
 12. [Project Plan](Project-Plan)
 
+## Phát triển và cập nhật kết quả Bài tập lớn 2
+
+1. [Project Direction (Updated)](Project-Direction-Updated)
+2. [MVP Scopes and User Flow (Updated)](MVP-User-Flow-Updated)
+3. [Usability Testing and Design Iteration](Usability-Testing-and-Design-Iteration)
+4. [Use of Generative AI](Use-of-Generative-AI)
+
 ## Liên kết dự án
 - **GitHub Organization:** [L02-Traidepbk-MobileDev](https://github.com/L02-Traidepbk-MobileDev)
 - **GitHub Repository:** [Flip Repository](https://github.com/L02-Traidepbk-MobileDev/flip)

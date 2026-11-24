@@ -1,6 +1,6 @@
 ## 1. Công cụ và phạm vi sử dụng
 
-Trong quá trình thực hiện dự án Flip, nhóm có sử dụng **ChatGPT, **Claude và **Stitch giúp hỗ trợ hoàn thành ý tưởng cũng như thúc đẩy tiến độ thực hiện.
+Trong quá trình thực hiện dự án Flip, nhóm có sử dụng ChatGPT, Claude và Stitch giúp hỗ trợ hoàn thành ý tưởng cũng như thúc đẩy tiến độ thực hiện.
 
 | Hạng mục | Vai trò hỗ trợ của AI |
 | :--- | :--- |

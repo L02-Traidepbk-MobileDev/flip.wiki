@@ -1,6 +1,6 @@
 ## 1. Công cụ và phạm vi sử dụng
 
-Trong quá trình thực hiện dự án Flip, nhóm có sử dụng ChatGPT, Claude và Stitch giúp hỗ trợ hoàn thành ý tưởng cũng như thúc đẩy tiến độ thực hiện.
+Trong quá trình thực hiện dự án Flip, nhóm sử dụng ChatGPT, Claude và Stitch để hỗ trợ phát triển ý tưởng, rà soát thiết kế và biên tập tài liệu dự án.
 
 | Hạng mục | Vai trò hỗ trợ của AI |
 | :--- | :--- |
@@ -17,9 +17,7 @@ Trong quá trình thực hiện dự án Flip, nhóm có sử dụng ChatGPT, Cl
 
 - Generative AI chỉ đóng vai trò **công cụ hỗ trợ**, không thay thế quá trình lên ý tưởng, sáng tạo và ra quyết định của các thành viên trong nhóm.
 - Nhóm chịu trách nhiệm chính trong việc xác định bài toán, lựa chọn phạm vi MVP, thiết kế giao diện, xây dựng prototype và tổ chức kiểm thử trải nghiệm người dùng.
-- Mọi đề xuất từ AI đều được nhóm kiểm chứng và điều chỉnh trước khi áp dụng thông qua việc đối chiếu trực tiếp với:
-  - **Dữ liệu nghiên cứu thực tế của nhóm:** Kết quả khảo sát người dùng và phân tích thị trường.
-  - **Ràng buộc nghiệp vụ cốt lõi của Flip:** Nguyên tắc *"No check-in, no discovery"*, cơ chế xác thực Geofence, Mutual Match và các tiêu chuẩn Privacy & Safety.
+- Nhóm rà soát và điều chỉnh các đề xuất của AI trước khi áp dụng. Với các đề xuất ảnh hưởng đến phạm vi MVP hoặc luồng sử dụng, nhóm đối chiếu với dữ liệu nghiên cứu phù hợp và các ràng buộc của Flip, gồm nguyên tắc “No check-in, No discovery”, kiểm tra vị trí bằng geofence, Mutual Match và các yêu cầu về quyền riêng tư và an toàn.
 - Nhóm cam kết sử dụng dữ liệu khảo sát và kết quả usability testing được thu thập từ người tham gia thực tế qua form khảo sát; không sử dụng dữ liệu hoặc phản hồi giả do AI tạo ra để thay thế kết quả kiểm thử.
 
 ---
@@ -27,3 +25,4 @@ Trong quá trình thực hiện dự án Flip, nhóm có sử dụng ChatGPT, Cl
 ## 3. Cam kết về tính trung thực học thuật
 
 - Các thành viên chịu trách nhiệm hoàn toàn về sản phẩm cuối cùng, đồng thời nắm vững và có khả năng giải trình mọi nội dung cũng như quyết định thiết kế đã triển khai.
+- Kết quả usability testing dựa trên quá trình người tham gia thực tế thực hiện các nhiệm vụ trên prototype và phản hồi của họ sau khi trải nghiệm. Nhóm thu thập và tổng hợp phản hồi trực tiếp từ 5 người dùng về prototype Flip.
